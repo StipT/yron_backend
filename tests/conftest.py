@@ -2,6 +2,9 @@ import os
 
 os.environ.setdefault("DATABASE_URL", "postgresql+asyncpg://yron@localhost:5433/yron_test")
 os.environ.setdefault("JWT_SECRET", "test-secret-key-that-is-long-enough-for-hs256")
+os.environ.setdefault("ENVIRONMENT", "test")
+os.environ["RATE_LIMIT_BACKEND"] = "memory"
+os.environ["EMAIL_BACKEND"] = "console"
 
 from collections.abc import AsyncIterator  # noqa: E402
 from typing import Any  # noqa: E402
@@ -10,11 +13,13 @@ import pytest  # noqa: E402
 from httpx import ASGITransport, AsyncClient  # noqa: E402
 from sqlalchemy import text, update  # noqa: E402
 
+from app.core.rate_limit import MemoryBackend, get_rate_limiter  # noqa: E402
 from app.db.session import SessionLocal, engine  # noqa: E402
 from app.main import app  # noqa: E402
 from app.models import Base, User  # noqa: E402
 from app.seed.__main__ import load_seed  # noqa: E402
 from app.services import exercises as exercise_service  # noqa: E402
+from app.services.email import EmailMessage, get_email_sender  # noqa: E402
 from app.services.storage import get_storage  # noqa: E402
 
 SEED_SLUGS = {
@@ -47,6 +52,9 @@ class FakeStorage:
         self.objects.pop(key, None)
         self.deleted.append(key)
 
+    async def upload(self, key: str, data: bytes, content_type: str) -> None:
+        self.objects[key] = {"ContentLength": len(data), "ContentType": content_type}
+
     def put(self, key: str, size: int = 1234) -> None:
         self.objects[key] = {"ContentLength": size, "ContentType": "image/jpeg"}
 
@@ -72,7 +80,26 @@ async def _clean_db(_schema) -> AsyncIterator[None]:
             if item.slug in SEED_SLUGS:
                 await exercise_service.admin_upsert(session, item)
         await session.commit()
+    backend = get_rate_limiter().backend
+    if isinstance(backend, MemoryBackend):
+        backend.reset()
     yield
+
+
+class Outbox(list[EmailMessage]):
+    async def send(self, message: EmailMessage) -> None:
+        self.append(message)
+
+    def token(self, index: int = -1) -> str:
+        return self[index].text.split("token=", 1)[1].split()[0]
+
+
+@pytest.fixture(autouse=True)
+def outbox() -> AsyncIterator[Outbox]:
+    box = Outbox()
+    app.dependency_overrides[get_email_sender] = lambda: box
+    yield box
+    app.dependency_overrides.pop(get_email_sender, None)
 
 
 @pytest.fixture

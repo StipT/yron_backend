@@ -94,12 +94,6 @@ async def test_change_password_revokes_other_sessions(client):
     assert login.status_code == 200
 
 
-async def test_oauth_placeholder(client):
-    resp = await client.post("/api/v1/auth/oauth/google")
-    assert resp.status_code == 501
-    assert resp.json()["error"]["code"] == "not_implemented"
-
-
 async def test_delete_account(client):
     tokens = await register(client)
     assert (await client.delete("/api/v1/me", headers=bearer(tokens))).status_code == 204

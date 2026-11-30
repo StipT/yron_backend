@@ -108,6 +108,49 @@ class TokenResponse(Schema):
     expires_in: int
     refresh_expires_in: int
     user: UserOut
+    is_new_user: bool = Field(
+        default=False, description="True when this call created the account (register/OAuth)"
+    )
+
+
+class EmailRequest(Schema):
+    email: EmailStr
+
+
+class PasswordResetConfirmRequest(Schema):
+    token: str = Field(min_length=10, max_length=256)
+    new_password: Password
+
+
+class TokenConfirmRequest(Schema):
+    token: str = Field(min_length=10, max_length=256)
+
+
+class MessageResponse(Schema):
+    message: str
+
+
+OAuthProvider = Literal["google", "apple"]
+
+
+class OAuthSignInRequest(Schema):
+    id_token: str = Field(min_length=20, max_length=8192)
+    nonce: str | None = Field(
+        default=None,
+        max_length=256,
+        description="Raw nonce used when requesting the ID token; the token's nonce claim must "
+        "equal it or its SHA-256 hex digest (Apple).",
+    )
+    # Apple only shares the user's name with the app on the first sign-in.
+    display_name: str | None = Field(default=None, max_length=100)
+    locale: LocaleCode | None = None
+    weight_unit: WeightUnit | None = None
+    timezone: str | None = None
+
+    @field_validator("timezone")
+    @classmethod
+    def _tz(cls, value: str | None) -> str | None:
+        return validate_timezone(value) if value is not None else value
 
 
 # ---------------------------------------------------------------- media
