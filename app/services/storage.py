@@ -24,6 +24,8 @@ class Storage(Protocol):
 
     async def head(self, key: str) -> dict[str, Any] | None: ...
 
+    async def upload(self, key: str, data: bytes, content_type: str) -> None: ...
+
     async def delete(self, key: str) -> None: ...
 
 
@@ -76,6 +78,16 @@ class S3Storage:
                 raise
 
         return await asyncio.to_thread(_head)
+
+    async def upload(self, key: str, data: bytes, content_type: str) -> None:
+        await asyncio.to_thread(
+            self._client.put_object,
+            Bucket=self.bucket,
+            Key=key,
+            Body=data,
+            ContentType=content_type,
+            CacheControl="public, max-age=31536000, immutable",
+        )
 
     async def delete(self, key: str) -> None:
         await asyncio.to_thread(self._client.delete_object, Bucket=self.bucket, Key=key)
