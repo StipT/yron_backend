@@ -1,0 +1,3563 @@
+[
+  {
+    "slug": "bench-press",
+    "primary_muscle": "chest",
+    "secondary_muscles": ["triceps", "shoulders"],
+    "equipment": "barbell",
+    "difficulty": "intermediate",
+    "mechanics": "compound",
+    "tracking_type": "reps",
+    "translations": {
+      "en": {
+        "name": "Barbell Bench Press",
+        "description": "A classic pressing movement that builds strength and size in the chest, with strong support from the triceps and front shoulders.",
+        "instructions": "Plant your feet firmly and brace your core. Lower the bar under control to your chest and press it back up without lifting your hips off the bench.",
+        "steps": [
+          "Lie on the bench with your eyes under the bar and your feet flat on the floor.",
+          "Grip the bar slightly wider than shoulder width and pull your shoulder blades back and down.",
+          "Unrack the bar and hold it over your shoulders with straight arms.",
+          "Lower the bar slowly to your mid chest, keeping your elbows at roughly 45 degrees.",
+          "Press the bar back up to the start position while keeping your hips on the bench."
+        ],
+        "tips": [
+          "Don't bounce the bar off your chest.",
+          "Keep your wrists stacked over your elbows.",
+          "Use a spotter or safety arms when training heavy."
+        ]
+      },
+      "de": {
+        "name": "Langhantel-Bankdrücken",
+        "description": "Eine klassische Druckübung, die Kraft und Masse in der Brust aufbaut und dabei Trizeps und vordere Schultern stark mitarbeiten lässt.",
+        "instructions": "Stell die Füße fest auf und spann deinen Rumpf an. Senke die Hantel kontrolliert zur Brust und drücke sie wieder hoch, ohne das Becken anzuheben.",
+        "steps": [
+          "Leg dich so auf die Bank, dass deine Augen unter der Stange sind, und stell die Füße flach auf.",
+          "Greif die Stange etwas breiter als schulterbreit und zieh die Schulterblätter nach hinten unten.",
+          "Heb die Stange aus der Ablage und halte sie mit gestreckten Armen über den Schultern.",
+          "Senke die Stange langsam zur mittleren Brust, die Ellenbogen etwa im 45-Grad-Winkel.",
+          "Drück die Stange zurück in die Ausgangsposition und lass das Becken auf der Bank."
+        ],
+        "tips": [
+          "Lass die Stange nicht von der Brust abfedern.",
+          "Halte die Handgelenke über den Ellenbogen.",
+          "Nutz bei schweren Sätzen einen Spotter oder Sicherheitsablagen."
+        ]
+      },
+      "hr": {
+        "name": "Bench press sa šipkom",
+        "description": "Klasična potisna vježba koja razvija snagu i masu prsa, uz snažnu pomoć tricepsa i prednjih ramena.",
+        "instructions": "Stopala čvrsto postavi na pod i zategni trup. Kontrolirano spusti šipku na prsa pa je potisni natrag gore bez podizanja kukova.",
+        "steps": [
+          "Lezi na klupu tako da su ti oči ispod šipke, a stopala ravno na podu.",
+          "Uhvati šipku malo šire od širine ramena i povuci lopatice prema natrag i dolje.",
+          "Skini šipku sa stalka i drži je ispruženim rukama iznad ramena.",
+          "Polako spusti šipku na sredinu prsa, s laktovima pod otprilike 45 stupnjeva.",
+          "Potisni šipku natrag u početni položaj, a kukove drži na klupi."
+        ],
+        "tips": [
+          "Ne odbijaj šipku od prsa.",
+          "Zapešća drži iznad laktova.",
+          "Kod težih serija koristi pomagača ili sigurnosne graničnike."
+        ]
+      }
+    }
+  },
+  {
+    "slug": "incline-press",
+    "primary_muscle": "chest",
+    "secondary_muscles": ["shoulders", "triceps"],
+    "equipment": "dumbbell",
+    "difficulty": "beginner",
+    "mechanics": "compound",
+    "tracking_type": "reps",
+    "translations": {
+      "en": {
+        "name": "Incline Dumbbell Press",
+        "description": "A pressing exercise on an inclined bench that emphasizes the upper chest and front shoulders.",
+        "instructions": "Set the bench to a slight incline. Keep your shoulder blades pulled back and press the dumbbells over your upper chest.",
+        "steps": [
+          "Set the bench to an incline of about 30 degrees.",
+          "Sit back with a dumbbell in each hand resting on your thighs, then kick them up as you lie back.",
+          "Hold the dumbbells at upper chest level with your palms facing forward.",
+          "Press the dumbbells up until your arms are almost straight.",
+          "Lower them slowly back to the start position."
+        ],
+        "tips": [
+          "A very steep incline shifts the work to your shoulders.",
+          "Don't clang the dumbbells together at the top.",
+          "Keep your feet planted and your back on the pad."
+        ]
+      },
+      "de": {
+        "name": "Schrägbankdrücken mit Kurzhanteln",
+        "description": "Eine Druckübung auf der Schrägbank, die vor allem die obere Brust und die vorderen Schultern trainiert.",
+        "instructions": "Stell die Bank auf eine leichte Schräge. Zieh die Schulterblätter zurück und drücke die Hanteln über die obere Brust.",
+        "steps": [
+          "Stell die Bank auf etwa 30 Grad ein.",
+          "Setz dich mit je einer Hantel auf den Oberschenkeln hin und bring sie beim Zurücklehnen nach oben.",
+          "Halte die Hanteln auf Höhe der oberen Brust, die Handflächen zeigen nach vorne.",
+          "Drück die Hanteln nach oben, bis deine Arme fast gestreckt sind.",
+          "Senke sie langsam wieder in die Ausgangsposition."
+        ],
+        "tips": [
+          "Eine zu steile Bank verlagert die Arbeit auf die Schultern.",
+          "Schlag die Hanteln oben nicht zusammen.",
+          "Lass die Füße fest am Boden und den Rücken an der Lehne."
+        ]
+      },
+      "hr": {
+        "name": "Kosi potisak bučicama",
+        "description": "Potisna vježba na kosoj klupi koja naglašava gornji dio prsa i prednja ramena.",
+        "instructions": "Namjesti klupu na blagi nagib. Zadrži lopatice povučene i potisni bučice iznad gornjeg dijela prsa.",
+        "steps": [
+          "Namjesti klupu na nagib od otprilike 30 stupnjeva.",
+          "Sjedni s bučicama na bedrima pa ih podigni dok se naslanjaš na klupu.",
+          "Drži bučice u visini gornjeg dijela prsa, s dlanovima okrenutim prema naprijed.",
+          "Potisni bučice prema gore dok ruke nisu gotovo ispružene.",
+          "Polako ih spusti natrag u početni položaj."
+        ],
+        "tips": [
+          "Prestrm nagib prebacuje rad na ramena.",
+          "Ne udaraj bučicama jednu o drugu na vrhu.",
+          "Stopala drži na podu, a leđa na naslonu."
+        ]
+      }
+    }
+  },
+  {
+    "slug": "cable-fly",
+    "primary_muscle": "chest",
+    "secondary_muscles": ["shoulders"],
+    "equipment": "cable",
+    "difficulty": "beginner",
+    "mechanics": "isolation",
+    "tracking_type": "reps",
+    "translations": {
+      "en": {
+        "name": "Cable Chest Fly",
+        "description": "An isolation exercise that keeps constant tension on the chest through a wide hugging motion.",
+        "instructions": "Keep your elbows slightly bent. Bring the handles together in front of your chest and return slowly into a comfortable stretch.",
+        "steps": [
+          "Set both pulleys to about shoulder height and grab a handle in each hand.",
+          "Step forward into a staggered stance with a slight forward lean.",
+          "Start with your arms open wide and your elbows slightly bent.",
+          "Bring the handles together in front of your chest in a wide arc.",
+          "Squeeze your chest briefly, then return slowly to the stretched position."
+        ],
+        "tips": [
+          "Keep the elbow angle fixed; don't turn it into a press.",
+          "Only stretch as far as feels comfortable for your shoulders."
+        ]
+      },
+      "de": {
+        "name": "Kabelzug-Fliegende für die Brust",
+        "description": "Eine Isolationsübung, die durch eine weite Umarmungsbewegung konstante Spannung auf die Brust bringt.",
+        "instructions": "Halte die Ellenbogen leicht gebeugt. Führe die Griffe vor der Brust zusammen und geh langsam in die Dehnung zurück.",
+        "steps": [
+          "Stell beide Rollen etwa auf Schulterhöhe ein und nimm in jede Hand einen Griff.",
+          "Mach einen Schritt nach vorne in eine Schrittstellung und lehn dich leicht vor.",
+          "Starte mit weit geöffneten Armen und leicht gebeugten Ellenbogen.",
+          "Führe die Griffe in einem weiten Bogen vor der Brust zusammen.",
+          "Spann die Brust kurz an und geh dann langsam zurück in die Dehnung."
+        ],
+        "tips": [
+          "Halte den Ellenbogenwinkel konstant und mach kein Drücken daraus.",
+          "Dehn nur so weit, wie es sich für deine Schultern gut anfühlt."
+        ]
+      },
+      "hr": {
+        "name": "Leptir na sajlama za prsa",
+        "description": "Izolacijska vježba koja kroz širok pokret grljenja drži stalnu napetost na prsima.",
+        "instructions": "Laktovi neka budu blago savijeni. Spoji ručke ispred prsa pa se polako vrati u ugodno istezanje.",
+        "steps": [
+          "Namjesti obje sajle otprilike u visinu ramena i uhvati po jednu ručku u svaku ruku.",
+          "Zakorači naprijed u raskorak i lagano se nagni prema naprijed.",
+          "Kreni s raširenim rukama i blago savijenim laktovima.",
+          "Širokim lukom spoji ručke ispred prsa.",
+          "Kratko stisni prsa pa se polako vrati u istegnuti položaj."
+        ],
+        "tips": [
+          "Kut u laktovima drži stalnim, nemoj pretvoriti pokret u potisak.",
+          "Isteži se samo koliko je ugodno za ramena."
+        ]
+      }
+    }
+  },
+  {
+    "slug": "triceps-pushdown",
+    "primary_muscle": "triceps",
+    "secondary_muscles": [],
+    "equipment": "cable",
+    "difficulty": "beginner",
+    "mechanics": "isolation",
+    "tracking_type": "reps",
+    "translations": {
+      "en": {
+        "name": "Rope Triceps Pushdown",
+        "description": "A cable isolation exercise with a rope attachment that targets all heads of the triceps.",
+        "instructions": "Keep your elbows tucked close to your body. Extend your arms downward and spread the rope ends apart without moving your shoulders.",
+        "steps": [
+          "Attach a rope to a high pulley and grab both ends with a neutral grip.",
+          "Stand tall with a slight forward lean and your elbows at your sides.",
+          "Push the rope down until your arms are fully extended.",
+          "Spread the rope ends apart at the bottom and squeeze your triceps.",
+          "Let the rope rise slowly until your forearms are just above parallel."
+        ],
+        "tips": [
+          "Don't let your elbows drift forward during the rep.",
+          "Avoid leaning your body weight into the rope."
+        ]
+      },
+      "de": {
+        "name": "Trizepsdrücken am Seil",
+        "description": "Eine Isolationsübung am Kabelzug mit Seil, die alle Köpfe des Trizeps trainiert.",
+        "instructions": "Halte die Ellenbogen eng am Körper. Strecke die Arme nach unten und trenne die Seilenden, ohne die Schultern mitzunehmen.",
+        "steps": [
+          "Häng ein Seil an die obere Rolle und greif beide Enden im neutralen Griff.",
+          "Steh aufrecht mit leichter Vorlage und den Ellenbogen seitlich am Körper.",
+          "Drück das Seil nach unten, bis deine Arme ganz gestreckt sind.",
+          "Zieh die Seilenden unten auseinander und spann den Trizeps an.",
+          "Lass das Seil langsam hochkommen, bis die Unterarme knapp über der Waagerechten sind."
+        ],
+        "tips": [
+          "Lass die Ellenbogen nicht nach vorne wandern.",
+          "Leg nicht dein Körpergewicht ins Seil."
+        ]
+      },
+      "hr": {
+        "name": "Potisak za triceps užetom",
+        "description": "Izolacijska vježba na sajli s užetom koja cilja sve glave tricepsa.",
+        "instructions": "Drži laktove uz tijelo. Ispruži ruke prema dolje i razdvoji uže, bez pomicanja ramena.",
+        "steps": [
+          "Zakači uže na gornju sajlu i uhvati oba kraja neutralnim hvatom.",
+          "Stani uspravno, blago nagnut naprijed, s laktovima uz bokove.",
+          "Potisni uže prema dolje dok ruke nisu potpuno ispružene.",
+          "Na dnu razdvoji krajeve užeta i stisni triceps.",
+          "Polako pusti uže gore dok podlaktice nisu malo iznad vodoravnog položaja."
+        ],
+        "tips": [
+          "Ne puštaj laktove da idu prema naprijed.",
+          "Ne oslanjaj se tjelesnom težinom na uže."
+        ]
+      }
+    }
+  },
+  {
+    "slug": "lat-pulldown",
+    "primary_muscle": "back",
+    "secondary_muscles": ["biceps", "shoulders"],
+    "equipment": "cable",
+    "difficulty": "beginner",
+    "mechanics": "compound",
+    "tracking_type": "reps",
+    "translations": {
+      "en": {
+        "name": "Lat Pulldown",
+        "description": "A vertical pulling exercise that builds the lats and upper back, and is a great step toward pull-ups.",
+        "instructions": "Brace your torso and pull the bar toward your upper chest. Lead the movement with your elbows and control the bar on the way back up.",
+        "steps": [
+          "Adjust the thigh pad so your legs are locked in snugly.",
+          "Grab the bar slightly wider than shoulder width with an overhand grip.",
+          "Lean back slightly and brace your core.",
+          "Pull the bar down to your upper chest by driving your elbows toward your ribs.",
+          "Let the bar rise slowly until your arms are fully extended."
+        ],
+        "tips": [
+          "Don't swing your torso back to move the weight.",
+          "Never pull the bar behind your neck."
+        ]
+      },
+      "de": {
+        "name": "Latzug",
+        "description": "Eine vertikale Zugübung, die den Latissimus und den oberen Rücken aufbaut und dich gut auf Klimmzüge vorbereitet.",
+        "instructions": "Spann den Oberkörper an und zieh die Stange zur oberen Brust. Führe die Bewegung mit den Ellenbogen und kontrolliere den Rückweg.",
+        "steps": [
+          "Stell das Beinpolster so ein, dass deine Oberschenkel fest fixiert sind.",
+          "Greif die Stange im Obergriff etwas breiter als schulterbreit.",
+          "Lehn dich leicht zurück und spann den Rumpf an.",
+          "Zieh die Stange zur oberen Brust, indem du die Ellenbogen Richtung Rippen führst.",
+          "Lass die Stange langsam hoch, bis deine Arme ganz gestreckt sind."
+        ],
+        "tips": [
+          "Schwing nicht mit dem Oberkörper nach hinten.",
+          "Zieh die Stange nie hinter den Nacken."
+        ]
+      },
+      "hr": {
+        "name": "Lat pulldown",
+        "description": "Vertikalna vježba povlačenja koja razvija latisimuse i gornji dio leđa te je odličan korak prema zgibovima.",
+        "instructions": "Zategni trup i povuci šipku prema gornjem dijelu prsa. Vodi pokret laktovima i kontroliraj povratak.",
+        "steps": [
+          "Namjesti jastučić za bedra tako da su ti noge čvrsto fiksirane.",
+          "Uhvati šipku nathvatom malo šire od širine ramena.",
+          "Lagano se nagni unatrag i zategni trup.",
+          "Povuci šipku do gornjeg dijela prsa vodeći laktove prema rebrima.",
+          "Polako pusti šipku gore dok ruke nisu potpuno ispružene."
+        ],
+        "tips": [
+          "Ne njiši se trupom unatrag da pomakneš teret.",
+          "Nikad ne povlači šipku iza vrata."
+        ]
+      }
+    }
+  },
+  {
+    "slug": "barbell-row",
+    "primary_muscle": "back",
+    "secondary_muscles": ["biceps", "lower_back", "traps"],
+    "equipment": "barbell",
+    "difficulty": "intermediate",
+    "mechanics": "compound",
+    "tracking_type": "reps",
+    "translations": {
+      "en": {
+        "name": "Bent-Over Barbell Row",
+        "description": "A heavy horizontal pull that builds thickness across the mid and upper back.",
+        "instructions": "Hinge forward from your hips with a neutral spine. Pull the bar toward your lower ribs without swinging your torso.",
+        "steps": [
+          "Stand with feet hip-width apart and hold the bar with an overhand grip just outside your legs.",
+          "Hinge at the hips with soft knees until your torso is at about 45 degrees or lower.",
+          "Brace your core and keep your back flat.",
+          "Pull the bar to your lower ribs, squeezing your shoulder blades together.",
+          "Lower the bar under control until your arms are straight."
+        ],
+        "tips": [
+          "Don't round your lower back.",
+          "If you have to jerk your torso up, the weight is too heavy."
+        ]
+      },
+      "de": {
+        "name": "Vorgebeugtes Langhantelrudern",
+        "description": "Eine schwere horizontale Zugübung, die den mittleren und oberen Rücken dicker macht.",
+        "instructions": "Beug dich aus der Hüfte mit neutraler Wirbelsäule vor. Zieh die Hantel zu den unteren Rippen, ohne den Oberkörper zu schwingen.",
+        "steps": [
+          "Stell dich hüftbreit hin und greif die Stange im Obergriff knapp außerhalb der Beine.",
+          "Beug dich mit leicht gebeugten Knien aus der Hüfte vor, bis dein Oberkörper etwa 45 Grad oder tiefer ist.",
+          "Spann den Rumpf an und halte den Rücken gerade.",
+          "Zieh die Stange zu den unteren Rippen und drück die Schulterblätter zusammen.",
+          "Senke die Stange kontrolliert, bis die Arme gestreckt sind."
+        ],
+        "tips": [
+          "Mach keinen runden unteren Rücken.",
+          "Wenn du den Oberkörper hochreißen musst, ist das Gewicht zu schwer."
+        ]
+      },
+      "hr": {
+        "name": "Pretklon veslanje šipkom",
+        "description": "Teška horizontalna vježba povlačenja koja daje debljinu srednjem i gornjem dijelu leđa.",
+        "instructions": "Napravi pretklon iz kukova uz neutralna leđa. Povuci šipku prema donjim rebrima bez njihanja trupa.",
+        "steps": [
+          "Stani u širini kukova i uhvati šipku nathvatom odmah izvan nogu.",
+          "Uz blago savijena koljena nagni se iz kukova dok trup nije na oko 45 stupnjeva ili niže.",
+          "Zategni trup i drži leđa ravnima.",
+          "Povuci šipku prema donjim rebrima i stisni lopatice.",
+          "Kontrolirano spusti šipku dok ruke nisu ispružene."
+        ],
+        "tips": [
+          "Ne zaobljuj donji dio leđa.",
+          "Ako moraš trzati trupom, teret je pretežak."
+        ]
+      }
+    }
+  },
+  {
+    "slug": "biceps-curl",
+    "primary_muscle": "biceps",
+    "secondary_muscles": ["forearms"],
+    "equipment": "dumbbell",
+    "difficulty": "beginner",
+    "mechanics": "isolation",
+    "tracking_type": "reps",
+    "translations": {
+      "en": {
+        "name": "Dumbbell Biceps Curl",
+        "description": "A fundamental arm exercise that builds the biceps, with some help from the forearms.",
+        "instructions": "Keep your upper arms still. Curl the dumbbells toward your shoulders and lower them under control.",
+        "steps": [
+          "Stand tall with a dumbbell in each hand, arms by your sides and palms facing forward.",
+          "Pin your elbows close to your torso.",
+          "Curl the dumbbells up toward your shoulders.",
+          "Squeeze your biceps briefly at the top.",
+          "Lower the dumbbells slowly until your arms are straight."
+        ],
+        "tips": [
+          "Don't swing your hips or lean back to lift the weight.",
+          "Fully straighten your arms at the bottom for a complete range of motion."
+        ]
+      },
+      "de": {
+        "name": "Kurzhantel-Bizepscurls",
+        "description": "Eine grundlegende Armübung, die den Bizeps aufbaut und die Unterarme mitarbeiten lässt.",
+        "instructions": "Lass die Oberarme ruhig. Curl die Hanteln zur Schulter und senke sie kontrolliert wieder ab.",
+        "steps": [
+          "Steh aufrecht mit je einer Hantel in der Hand, Arme seitlich, Handflächen nach vorne.",
+          "Halte die Ellenbogen eng am Oberkörper.",
+          "Curl die Hanteln Richtung Schultern.",
+          "Spann den Bizeps oben kurz an.",
+          "Senke die Hanteln langsam, bis deine Arme gestreckt sind."
+        ],
+        "tips": [
+          "Hol keinen Schwung aus der Hüfte und lehn dich nicht zurück.",
+          "Streck die Arme unten ganz für den vollen Bewegungsumfang."
+        ]
+      },
+      "hr": {
+        "name": "Biceps pregib bučicama",
+        "description": "Osnovna vježba za ruke koja razvija biceps, uz pomoć podlaktica.",
+        "instructions": "Nadlaktice drži mirnima. Podigni bučice prema ramenima i spusti ih pod kontrolom.",
+        "steps": [
+          "Stani uspravno s bučicom u svakoj ruci, ruke uz tijelo, dlanovi prema naprijed.",
+          "Laktove drži blizu trupa.",
+          "Savij ruke i podigni bučice prema ramenima.",
+          "Na vrhu kratko stisni biceps.",
+          "Polako spusti bučice dok ruke nisu ispružene."
+        ],
+        "tips": [
+          "Ne njiši kukovima i ne zabacuj se unatrag.",
+          "Na dnu potpuno ispruži ruke za puni opseg pokreta."
+        ]
+      }
+    }
+  },
+  {
+    "slug": "squat",
+    "primary_muscle": "quads",
+    "secondary_muscles": ["glutes", "hamstrings", "lower_back"],
+    "equipment": "barbell",
+    "difficulty": "advanced",
+    "mechanics": "compound",
+    "tracking_type": "reps",
+    "translations": {
+      "en": {
+        "name": "Barbell Back Squat",
+        "description": "A foundational lower-body lift that builds the quads and glutes while challenging your whole body for stability.",
+        "instructions": "Brace yourself before every rep. Bend your hips and knees to a solid depth and drive back up through your whole foot.",
+        "steps": [
+          "Set the bar at upper chest height and place it across your upper back.",
+          "Unrack the bar and step back into a stance about shoulder-width apart, toes slightly out.",
+          "Take a deep breath and brace your core.",
+          "Sit down by bending your hips and knees, keeping your knees in line with your toes.",
+          "Descend to a depth you can control with a neutral spine.",
+          "Drive up through your whole foot until you are standing tall."
+        ],
+        "tips": [
+          "Don't let your knees cave inward.",
+          "Keep your heels on the floor throughout.",
+          "Squat inside a rack with safety bars set at the right height."
+        ]
+      },
+      "de": {
+        "name": "Langhantel-Kniebeuge",
+        "description": "Eine Grundübung für den Unterkörper, die Quadrizeps und Gesäß aufbaut und deinen ganzen Körper in Sachen Stabilität fordert.",
+        "instructions": "Spann dich vor jeder Wiederholung an. Beug Hüfte und Knie bis zu einer sauberen Tiefe und drück dich über den ganzen Fuß wieder hoch.",
+        "steps": [
+          "Stell die Ablage etwa auf Höhe der oberen Brust ein und leg die Stange auf deinen oberen Rücken.",
+          "Heb die Stange aus und geh zurück in einen etwa schulterbreiten Stand, Zehen leicht nach außen.",
+          "Atme tief ein und spann den Rumpf an.",
+          "Geh nach unten, indem du Hüfte und Knie beugst, die Knie zeigen in Richtung Zehen.",
+          "Geh so tief, wie du es mit neutraler Wirbelsäule kontrollieren kannst.",
+          "Drück dich über den ganzen Fuß nach oben, bis du aufrecht stehst."
+        ],
+        "tips": [
+          "Lass die Knie nicht nach innen fallen.",
+          "Halte die Fersen die ganze Zeit am Boden.",
+          "Beug im Rack mit richtig eingestellten Sicherheitsablagen."
+        ]
+      },
+      "hr": {
+        "name": "Stražnji čučanj sa šipkom",
+        "description": "Temeljna vježba za donji dio tijela koja razvija kvadricepse i gluteuse, a cijelo tijelo izaziva na stabilnost.",
+        "instructions": "Zategni tijelo prije svakog ponavljanja. Savij kukove i koljena do sigurne dubine pa se odgurni kroz cijelo stopalo.",
+        "steps": [
+          "Namjesti šipku u visinu gornjeg dijela prsa i postavi je na gornji dio leđa.",
+          "Skini šipku i odmakni se u stav otprilike u širini ramena, prsti blago prema van.",
+          "Duboko udahni i zategni trup.",
+          "Spusti se savijanjem kukova i koljena, koljena prate smjer prstiju.",
+          "Spusti se do dubine koju kontroliraš s neutralnim leđima.",
+          "Odgurni se kroz cijelo stopalo dok se ne uspraviš."
+        ],
+        "tips": [
+          "Ne dopusti da ti koljena padaju prema unutra.",
+          "Pete drži na podu cijelo vrijeme.",
+          "Čučnjeve radi u stalku sa sigurnosnim graničnicima na pravoj visini."
+        ]
+      }
+    }
+  },
+  {
+    "slug": "leg-extension",
+    "primary_muscle": "quads",
+    "secondary_muscles": [],
+    "equipment": "machine",
+    "difficulty": "beginner",
+    "mechanics": "isolation",
+    "tracking_type": "reps",
+    "translations": {
+      "en": {
+        "name": "Leg Extension",
+        "description": "A machine isolation exercise that targets the quadriceps directly.",
+        "instructions": "Line your knees up with the machine's pivot point. Extend your legs without aggressively locking out and lower the weight slowly.",
+        "steps": [
+          "Adjust the back rest so your knees line up with the machine's pivot.",
+          "Set the ankle pad just above your feet on the lower shin.",
+          "Hold the side handles and sit tall.",
+          "Extend your legs until they are nearly straight and squeeze your quads.",
+          "Lower the weight slowly back to the start."
+        ],
+        "tips": [
+          "Don't kick the weight up with momentum.",
+          "Keep your hips down on the seat."
+        ]
+      },
+      "de": {
+        "name": "Beinstrecker",
+        "description": "Eine Isolationsübung an der Maschine, die gezielt den Quadrizeps trainiert.",
+        "instructions": "Richte die Knie an der Achse des Geräts aus. Strecke die Beine ohne hartes Durchdrücken und senke das Gewicht langsam ab.",
+        "steps": [
+          "Stell die Rückenlehne so ein, dass deine Knie auf Höhe der Drehachse sind.",
+          "Stell das Fußpolster knapp über den Füßen am unteren Schienbein ein.",
+          "Halt dich an den Seitengriffen fest und sitz aufrecht.",
+          "Streck die Beine, bis sie fast gerade sind, und spann den Quadrizeps an.",
+          "Senke das Gewicht langsam zurück in die Ausgangsposition."
+        ],
+        "tips": [
+          "Tritt das Gewicht nicht mit Schwung hoch.",
+          "Lass dein Becken auf dem Sitz."
+        ]
+      },
+      "hr": {
+        "name": "Ekstenzija nogu",
+        "description": "Izolacijska vježba na spravi koja izravno cilja kvadricepse.",
+        "instructions": "Koljena poravnaj s osi sprave. Ispruži noge bez agresivnog zaključavanja i spuštaj pod kontrolom.",
+        "steps": [
+          "Namjesti naslon tako da su ti koljena u ravnini s osi sprave.",
+          "Postavi jastučić odmah iznad stopala na donji dio potkoljenice.",
+          "Uhvati bočne ručke i sjedi uspravno.",
+          "Ispruži noge dok nisu gotovo ravne i stisni kvadricepse.",
+          "Polako spusti teret natrag na početak."
+        ],
+        "tips": [
+          "Ne izbacuj teret zamahom.",
+          "Kukove drži na sjedalu."
+        ]
+      }
+    }
+  },
+  {
+    "slug": "plank",
+    "primary_muscle": "abs",
+    "secondary_muscles": ["obliques", "shoulders"],
+    "equipment": "bodyweight",
+    "difficulty": "beginner",
+    "mechanics": "isolation",
+    "tracking_type": "duration",
+    "translations": {
+      "en": {
+        "name": "Plank",
+        "description": "A timed hold that builds core stability and endurance in the abs and surrounding muscles.",
+        "instructions": "Keep your elbows under your shoulders and your body in one straight line. Brace your core and keep breathing calmly.",
+        "steps": [
+          "Place your forearms on the floor with your elbows directly under your shoulders.",
+          "Extend your legs back and rest on your toes.",
+          "Squeeze your glutes and brace your abs so your body forms a straight line.",
+          "Hold the position while breathing steadily.",
+          "Lower your knees to the floor when the time is up or your form breaks."
+        ],
+        "tips": [
+          "Don't let your hips sag or pike up.",
+          "Keep your neck neutral by looking at the floor."
+        ]
+      },
+      "de": {
+        "name": "Plank",
+        "description": "Eine Halteübung auf Zeit, die Stabilität und Ausdauer in den Bauchmuskeln und der gesamten Körpermitte aufbaut.",
+        "instructions": "Halte die Ellenbogen unter den Schultern und den Körper in einer Linie. Spann die Körpermitte an und atme ruhig weiter.",
+        "steps": [
+          "Stütz dich auf die Unterarme, die Ellenbogen direkt unter den Schultern.",
+          "Streck die Beine nach hinten und stell dich auf die Zehenspitzen.",
+          "Spann Gesäß und Bauch an, sodass dein Körper eine gerade Linie bildet.",
+          "Halte die Position und atme gleichmäßig weiter.",
+          "Leg die Knie ab, wenn die Zeit um ist oder deine Haltung nachlässt."
+        ],
+        "tips": [
+          "Lass die Hüfte weder durchhängen noch nach oben schieben.",
+          "Halte den Nacken neutral und schau auf den Boden."
+        ]
+      },
+      "hr": {
+        "name": "Plank",
+        "description": "Statička vježba na vrijeme koja razvija stabilnost i izdržljivost trbušnih mišića i cijelog trupa.",
+        "instructions": "Laktovi neka budu ispod ramena, a tijelo u ravnoj liniji. Zategni trup i diši mirno.",
+        "steps": [
+          "Osloni se na podlaktice s laktovima točno ispod ramena.",
+          "Ispruži noge prema natrag i osloni se na prste.",
+          "Stisni gluteuse i zategni trbuh tako da tijelo bude u ravnoj liniji.",
+          "Zadrži položaj i diši ravnomjerno.",
+          "Spusti koljena na pod kad istekne vrijeme ili kad ti se položaj pokvari."
+        ],
+        "tips": [
+          "Ne dopusti da kukovi propadnu ili da se podignu previsoko.",
+          "Vrat drži neutralnim i gledaj u pod."
+        ]
+      }
+    }
+  },
+  {
+    "slug": "overhead-press",
+    "primary_muscle": "shoulders",
+    "secondary_muscles": ["triceps", "traps", "abs"],
+    "equipment": "barbell",
+    "difficulty": "intermediate",
+    "mechanics": "compound",
+    "tracking_type": "reps",
+    "translations": {
+      "en": {
+        "name": "Standing Barbell Overhead Press",
+        "description": "A standing vertical press that builds strong shoulders and triceps while demanding a stable core.",
+        "instructions": "Brace your core and keep your ribs down. Press the bar overhead without arching your lower back, then return it to shoulder height.",
+        "steps": [
+          "Set the bar at shoulder height in a rack and grip it just outside shoulder width.",
+          "Unrack the bar so it rests on your front shoulders, elbows slightly in front of the bar.",
+          "Stand with feet hip-width apart, squeeze your glutes and brace your core.",
+          "Press the bar straight up, moving your head back slightly to clear the path.",
+          "Finish with the bar over your mid foot and your head through, then lower it to your shoulders."
+        ],
+        "tips": [
+          "Don't lean back to turn it into an incline press.",
+          "Keep your wrists straight and stacked over your elbows."
+        ]
+      },
+      "de": {
+        "name": "Stehendes Langhantel-Schulterdrücken",
+        "description": "Eine stehende Druckübung über Kopf, die starke Schultern und Trizeps aufbaut und einen stabilen Rumpf verlangt.",
+        "instructions": "Spann den Rumpf an und halte die Rippen unten. Drücke die Hantel über Kopf, ohne ins Hohlkreuz zu fallen, und führe sie zur Schulterhöhe zurück.",
+        "steps": [
+          "Stell die Stange im Rack auf Schulterhöhe ein und greif knapp außerhalb der Schulterbreite.",
+          "Heb die Stange aus, sodass sie auf den vorderen Schultern liegt, Ellenbogen leicht vor der Stange.",
+          "Stell dich hüftbreit hin, spann Gesäß und Rumpf an.",
+          "Drück die Stange gerade nach oben und nimm den Kopf kurz leicht zurück.",
+          "Beende die Bewegung mit der Stange über dem Mittelfuß und dem Kopf darunter, dann senk sie zu den Schultern."
+        ],
+        "tips": [
+          "Lehn dich nicht zurück, sonst wird es ein Schrägbankdrücken.",
+          "Halte die Handgelenke gerade über den Ellenbogen."
+        ]
+      },
+      "hr": {
+        "name": "Potisak iznad glave sa šipkom",
+        "description": "Stojeći vertikalni potisak koji razvija snažna ramena i triceps te zahtijeva stabilan trup.",
+        "instructions": "Zategni trup i drži rebra spuštenima. Potisni šipku iznad glave bez zabacivanja leđa pa je vrati do visine ramena.",
+        "steps": [
+          "Namjesti šipku u stalku u visinu ramena i uhvati je malo šire od ramena.",
+          "Skini šipku tako da leži na prednjim ramenima, s laktovima malo ispred šipke.",
+          "Stani u širini kukova, stisni gluteuse i zategni trup.",
+          "Potisni šipku ravno gore i lagano pomakni glavu unatrag da je ne zakačiš.",
+          "Završi sa šipkom iznad sredine stopala i glavom ispod nje, pa je spusti na ramena."
+        ],
+        "tips": [
+          "Ne zabacuj se unatrag da pokret ne postane kosi potisak.",
+          "Zapešća drži ravnima i iznad laktova."
+        ]
+      }
+    }
+  },
+  {
+    "slug": "lateral-raise",
+    "primary_muscle": "shoulders",
+    "secondary_muscles": ["traps"],
+    "equipment": "dumbbell",
+    "difficulty": "beginner",
+    "mechanics": "isolation",
+    "tracking_type": "reps",
+    "translations": {
+      "en": {
+        "name": "Dumbbell Lateral Raise",
+        "description": "An isolation exercise for the side delts that helps build wider-looking shoulders.",
+        "instructions": "Raise your arms to shoulder height with slightly bent elbows. Move with control and avoid swinging or shrugging.",
+        "steps": [
+          "Stand tall with a light dumbbell in each hand at your sides.",
+          "Bend your elbows slightly and lean forward a touch.",
+          "Raise the dumbbells out to the sides until your arms reach shoulder height.",
+          "Pause briefly at the top.",
+          "Lower the dumbbells slowly back to your sides."
+        ],
+        "tips": [
+          "Lead with your elbows, not your hands.",
+          "Keep your shoulders down away from your ears.",
+          "Use lighter weights; this muscle responds well to strict reps."
+        ]
+      },
+      "de": {
+        "name": "Kurzhantel-Seitheben",
+        "description": "Eine Isolationsübung für die seitlichen Schultern, die für optisch breitere Schultern sorgt.",
+        "instructions": "Heb die Arme mit leicht gebeugten Ellenbogen bis auf Schulterhöhe. Arbeite kontrolliert und vermeide Schwung oder Schulterzucken.",
+        "steps": [
+          "Steh aufrecht mit je einer leichten Hantel seitlich neben dem Körper.",
+          "Beug die Ellenbogen leicht und lehn dich ein kleines Stück nach vorne.",
+          "Heb die Hanteln seitlich an, bis deine Arme auf Schulterhöhe sind.",
+          "Halte oben kurz inne.",
+          "Senke die Hanteln langsam wieder neben den Körper."
+        ],
+        "tips": [
+          "Führe die Bewegung mit den Ellenbogen, nicht mit den Händen.",
+          "Halte die Schultern unten, weg von den Ohren.",
+          "Nimm leichtere Gewichte, saubere Wiederholungen bringen hier mehr."
+        ]
+      },
+      "hr": {
+        "name": "Bočno podizanje bučica",
+        "description": "Izolacijska vježba za bočna ramena koja pomaže da ramena izgledaju šira.",
+        "instructions": "Uz blago savijene laktove podigni ruke do visine ramena. Radi kontrolirano, bez slijeganja ramenima i zamaha.",
+        "steps": [
+          "Stani uspravno s laganom bučicom u svakoj ruci uz bokove.",
+          "Blago savij laktove i malo se nagni naprijed.",
+          "Podigni bučice u stranu dok ruke ne dođu do visine ramena.",
+          "Kratko zastani na vrhu.",
+          "Polako spusti bučice natrag uz bokove."
+        ],
+        "tips": [
+          "Pokret vodi laktovima, ne šakama.",
+          "Ramena drži spuštena, daleko od ušiju.",
+          "Koristi lakše bučice, ovdje više vrijede strogo odrađena ponavljanja."
+        ]
+      }
+    }
+  },
+  {
+    "slug": "face-pull",
+    "primary_muscle": "shoulders",
+    "secondary_muscles": ["traps", "back"],
+    "equipment": "cable",
+    "difficulty": "intermediate",
+    "mechanics": "isolation",
+    "tracking_type": "reps",
+    "translations": {
+      "en": {
+        "name": "Cable Face Pull",
+        "description": "A cable pull that strengthens the rear delts and upper back and supports healthy shoulder posture.",
+        "instructions": "Pull the rope toward your forehead with your elbows high. Keep your torso still and gently squeeze your shoulder blades together.",
+        "steps": [
+          "Attach a rope to a pulley set at about face height.",
+          "Grab the rope with palms facing each other and step back until your arms are straight.",
+          "Stand tall with a slight lean back and your core braced.",
+          "Pull the rope toward your forehead, keeping your elbows high and spreading the ends apart.",
+          "Return slowly until your arms are straight again."
+        ],
+        "tips": [
+          "Don't let your elbows drop below your shoulders.",
+          "Use a moderate weight and focus on the squeeze."
+        ]
+      },
+      "de": {
+        "name": "Face Pull am Kabel",
+        "description": "Eine Zugübung am Kabel, die hintere Schultern und oberen Rücken stärkt und eine gesunde Schulterhaltung unterstützt.",
+        "instructions": "Zieh das Seil mit hohen Ellenbogen Richtung Stirn. Halte den Oberkörper ruhig und zieh die Schulterblätter sanft zusammen.",
+        "steps": [
+          "Häng ein Seil an eine Rolle etwa auf Gesichtshöhe.",
+          "Greif das Seil mit zueinander zeigenden Handflächen und geh zurück, bis deine Arme gestreckt sind.",
+          "Steh aufrecht, lehn dich leicht zurück und spann den Rumpf an.",
+          "Zieh das Seil Richtung Stirn, halte die Ellenbogen hoch und zieh die Enden auseinander.",
+          "Geh langsam zurück, bis die Arme wieder gestreckt sind."
+        ],
+        "tips": [
+          "Lass die Ellenbogen nicht unter Schulterhöhe fallen.",
+          "Nimm ein moderates Gewicht und konzentrier dich aufs Zusammenziehen."
+        ]
+      },
+      "hr": {
+        "name": "Face pull na sajli",
+        "description": "Povlačenje na sajli koje jača stražnja ramena i gornji dio leđa te podržava zdravo držanje ramena.",
+        "instructions": "Povuci uže prema čelu s laktovima visoko. Trup drži mirnim i lagano stisni lopatice.",
+        "steps": [
+          "Zakači uže na sajlu otprilike u visini lica.",
+          "Uhvati uže s dlanovima okrenutim jedan prema drugome i odmakni se dok ruke nisu ispružene.",
+          "Stani uspravno, blago nagnut unatrag, sa zategnutim trupom.",
+          "Povuci uže prema čelu, laktove drži visoko i razdvoji krajeve užeta.",
+          "Polako se vrati dok ruke ponovno nisu ispružene."
+        ],
+        "tips": [
+          "Ne spuštaj laktove ispod visine ramena.",
+          "Koristi umjeren teret i fokusiraj se na stiskanje lopatica."
+        ]
+      }
+    }
+  },
+  {
+    "slug": "seated-dumbbell-press",
+    "primary_muscle": "shoulders",
+    "secondary_muscles": ["triceps"],
+    "equipment": "dumbbell",
+    "difficulty": "beginner",
+    "mechanics": "compound",
+    "tracking_type": "reps",
+    "translations": {
+      "en": {
+        "name": "Seated Dumbbell Shoulder Press",
+        "description": "A seated overhead press that builds the front and side delts with good back support.",
+        "instructions": "Sit tall with your back against the pad and your core braced. Press the dumbbells overhead and lower them slowly to about ear level.",
+        "steps": [
+          "Set a bench upright and sit with your back firmly against the pad.",
+          "Bring the dumbbells to shoulder height with your palms facing forward.",
+          "Brace your core and keep your feet planted.",
+          "Press the dumbbells overhead until your arms are almost straight.",
+          "Lower them slowly back to about ear level."
+        ],
+        "tips": [
+          "Don't arch your lower back off the pad.",
+          "Keep your forearms vertical throughout the press."
+        ]
+      },
+      "de": {
+        "name": "Sitzendes Kurzhantel-Schulterdrücken",
+        "description": "Ein sitzendes Drücken über Kopf, das vordere und seitliche Schultern mit guter Rückenstütze aufbaut.",
+        "instructions": "Setz dich aufrecht mit dem Rücken an die Lehne und spann den Rumpf an. Drück die Hanteln über Kopf und senke sie langsam bis etwa auf Ohrhöhe.",
+        "steps": [
+          "Stell die Bank aufrecht und setz dich mit dem Rücken fest an die Lehne.",
+          "Bring die Hanteln auf Schulterhöhe, die Handflächen zeigen nach vorne.",
+          "Spann den Rumpf an und stell die Füße fest auf.",
+          "Drück die Hanteln über Kopf, bis deine Arme fast gestreckt sind.",
+          "Senke sie langsam zurück bis etwa auf Ohrhöhe."
+        ],
+        "tips": [
+          "Mach kein Hohlkreuz und bleib mit dem Rücken an der Lehne.",
+          "Halte die Unterarme während des Drückens senkrecht."
+        ]
+      },
+      "hr": {
+        "name": "Sjedeći potisak bučicama",
+        "description": "Sjedeći potisak iznad glave koji razvija prednja i bočna ramena uz dobar oslonac za leđa.",
+        "instructions": "Sjedi uspravno s leđima uz naslon i zategnutim trupom. Potisni bučice iznad glave i polako ih spusti otprilike do visine ušiju.",
+        "steps": [
+          "Namjesti klupu uspravno i sjedni s leđima čvrsto uz naslon.",
+          "Podigni bučice u visinu ramena s dlanovima prema naprijed.",
+          "Zategni trup i stopala drži čvrsto na podu.",
+          "Potisni bučice iznad glave dok ruke nisu gotovo ispružene.",
+          "Polako ih spusti natrag otprilike do visine ušiju."
+        ],
+        "tips": [
+          "Ne odvajaj donji dio leđa od naslona.",
+          "Podlaktice drži okomito tijekom cijelog potiska."
+        ]
+      }
+    }
+  },
+  {
+    "slug": "cable-crunch",
+    "primary_muscle": "abs",
+    "secondary_muscles": ["obliques"],
+    "equipment": "cable",
+    "difficulty": "intermediate",
+    "mechanics": "isolation",
+    "tracking_type": "reps",
+    "translations": {
+      "en": {
+        "name": "Cable Crunch",
+        "description": "A kneeling cable exercise that lets you load the abs progressively through spinal flexion.",
+        "instructions": "Kneel below a high pulley holding the rope beside your head. Curl your ribs toward your hips by crunching your abs, then return slowly without sitting back.",
+        "steps": [
+          "Attach a rope to a high pulley and kneel a short distance in front of it.",
+          "Hold the rope ends beside your head or in front of your forehead.",
+          "Keep your hips fixed in place above your knees.",
+          "Crunch down by rounding your spine and pulling your ribs toward your hips.",
+          "Squeeze your abs at the bottom, then return slowly to the start."
+        ],
+        "tips": [
+          "Don't pull with your arms or sit back on your heels.",
+          "Think about bringing your chest toward your pelvis."
+        ]
+      },
+      "de": {
+        "name": "Cable Crunch",
+        "description": "Eine kniende Übung am Kabelzug, mit der du deine Bauchmuskeln über das Einrollen der Wirbelsäule progressiv belasten kannst.",
+        "instructions": "Knie dich unter eine hohe Rolle und halte das Seil neben dem Kopf. Roll die Rippen durch Anspannen des Bauchs Richtung Hüfte ein und geh langsam zurück, ohne dich nach hinten zu setzen.",
+        "steps": [
+          "Häng ein Seil an die obere Rolle und knie dich ein kleines Stück davor.",
+          "Halte die Seilenden neben dem Kopf oder vor der Stirn.",
+          "Lass die Hüfte fest über den Knien.",
+          "Roll dich nach unten ein und zieh die Rippen Richtung Becken.",
+          "Spann den Bauch unten an und geh dann langsam zurück in die Ausgangsposition."
+        ],
+        "tips": [
+          "Zieh nicht mit den Armen und setz dich nicht auf die Fersen.",
+          "Denk daran, die Brust Richtung Becken zu bringen."
+        ]
+      },
+      "hr": {
+        "name": "Cable crunch",
+        "description": "Vježba na sajli u klečećem položaju kojom postupno opterećuješ trbušne mišiće kroz savijanje kralježnice.",
+        "instructions": "Klekni ispod gornje sajle i drži uže uz glavu. Savij rebra prema kukovima stiskanjem trbuha pa se polako vrati bez sjedanja na pete.",
+        "steps": [
+          "Zakači uže na gornju sajlu i klekni malo ispred nje.",
+          "Drži krajeve užeta uz glavu ili ispred čela.",
+          "Kukove drži fiksno iznad koljena.",
+          "Savij se prema dolje zaobljavanjem kralježnice i povlačenjem rebara prema kukovima.",
+          "Na dnu stisni trbuh pa se polako vrati na početak."
+        ],
+        "tips": [
+          "Ne vuci rukama i ne sjedaj na pete.",
+          "Zamisli da privlačiš prsa prema zdjelici."
+        ]
+      }
+    }
+  },
+  {
+    "slug": "deadlift",
+    "primary_muscle": "hamstrings",
+    "secondary_muscles": ["glutes", "lower_back", "back"],
+    "equipment": "barbell",
+    "difficulty": "advanced",
+    "mechanics": "compound",
+    "tracking_type": "reps",
+    "translations": {
+      "en": {
+        "name": "Conventional Deadlift",
+        "description": "A full-body pull from the floor that builds the hamstrings, glutes and entire back.",
+        "instructions": "Set your back flat and brace hard before the bar leaves the floor. Push the floor away and keep the bar close to your legs until you stand tall.",
+        "steps": [
+          "Stand with your mid foot under the bar and feet about hip-width apart.",
+          "Hinge down and grip the bar just outside your legs.",
+          "Bend your knees until your shins touch the bar, then flatten your back and lift your chest.",
+          "Take a deep breath, brace, and pull the slack out of the bar.",
+          "Push through the floor and stand up, keeping the bar close to your body.",
+          "Lower the bar by hinging at the hips first, then bending your knees."
+        ],
+        "tips": [
+          "Never let your lower back round under load.",
+          "Don't jerk the bar off the floor.",
+          "Finish by standing tall, not by leaning back."
+        ]
+      },
+      "de": {
+        "name": "Kreuzheben",
+        "description": "Ein Ganzkörperzug vom Boden, der hintere Oberschenkel, Gesäß und den gesamten Rücken aufbaut.",
+        "instructions": "Mach den Rücken gerade und spann dich fest an, bevor die Stange den Boden verlässt. Drück dich vom Boden weg und halte die Stange nah an den Beinen, bis du aufrecht stehst.",
+        "steps": [
+          "Stell dich mit dem Mittelfuß unter die Stange, die Füße etwa hüftbreit.",
+          "Beug dich aus der Hüfte runter und greif die Stange knapp außerhalb der Beine.",
+          "Beug die Knie, bis die Schienbeine die Stange berühren, mach den Rücken gerade und heb die Brust.",
+          "Atme tief ein, spann dich an und nimm die Spannung in die Stange.",
+          "Drück dich vom Boden weg und richte dich auf, die Stange bleibt nah am Körper.",
+          "Senke die Stange, indem du zuerst die Hüfte nach hinten schiebst und dann die Knie beugst."
+        ],
+        "tips": [
+          "Lass deinen unteren Rücken unter Last nie rund werden.",
+          "Reiß die Stange nicht vom Boden.",
+          "Beende die Bewegung aufrecht, ohne dich nach hinten zu lehnen."
+        ]
+      },
+      "hr": {
+        "name": "Mrtvo dizanje",
+        "description": "Vježba povlačenja s poda za cijelo tijelo koja razvija stražnju ložu, gluteuse i cijela leđa.",
+        "instructions": "Izravnaj leđa i snažno se zategni prije nego šipka napusti pod. Odgurni pod od sebe i drži šipku blizu nogu dok se potpuno ne uspraviš.",
+        "steps": [
+          "Stani tako da ti je sredina stopala ispod šipke, a stopala otprilike u širini kukova.",
+          "Nagni se iz kukova i uhvati šipku odmah izvan nogu.",
+          "Savij koljena dok potkoljenice ne dodirnu šipku, izravnaj leđa i podigni prsa.",
+          "Duboko udahni, zategni se i napni šipku prije dizanja.",
+          "Odgurni se od poda i ustani, a šipku drži blizu tijela.",
+          "Spusti šipku tako da prvo pomakneš kukove unatrag, a zatim savij koljena."
+        ],
+        "tips": [
+          "Nikad ne dopusti da ti se donji dio leđa zaobli pod opterećenjem.",
+          "Ne trzaj šipku s poda.",
+          "Završi uspravno, bez zabacivanja unatrag."
+        ]
+      }
+    }
+  },
+  {
+    "slug": "cable-triceps-pushdown",
+    "primary_muscle": "triceps",
+    "secondary_muscles": [],
+    "equipment": "cable",
+    "difficulty": "beginner",
+    "mechanics": "isolation",
+    "tracking_type": "reps",
+    "translations": {
+      "en": {
+        "name": "Cable Triceps Pushdown",
+        "description": "A straight-bar cable pushdown that isolates the triceps and allows heavy, stable loading.",
+        "instructions": "Keep your elbows pinned to your sides. Push the bar down until your arms are straight and let it rise slowly without moving your shoulders.",
+        "steps": [
+          "Attach a straight bar to a high pulley and grip it overhand about shoulder-width apart.",
+          "Stand tall with a slight forward lean and your elbows at your sides.",
+          "Push the bar down until your arms are fully extended.",
+          "Squeeze your triceps at the bottom.",
+          "Let the bar rise slowly until your forearms are just above parallel."
+        ],
+        "tips": [
+          "Don't let your elbows flare out or move forward.",
+          "Keep your wrists straight."
+        ]
+      },
+      "de": {
+        "name": "Trizepsdrücken am Kabel",
+        "description": "Trizepsdrücken mit gerader Stange am Kabel, das den Trizeps isoliert und stabile, schwere Belastung erlaubt.",
+        "instructions": "Halte die Ellenbogen fest an den Seiten. Drück die Stange nach unten, bis die Arme gestreckt sind, und lass sie langsam hochkommen, ohne die Schultern zu bewegen.",
+        "steps": [
+          "Häng eine gerade Stange an die obere Rolle und greif sie im Obergriff etwa schulterbreit.",
+          "Steh aufrecht mit leichter Vorlage und den Ellenbogen seitlich am Körper.",
+          "Drück die Stange nach unten, bis deine Arme ganz gestreckt sind.",
+          "Spann den Trizeps unten an.",
+          "Lass die Stange langsam hoch, bis die Unterarme knapp über der Waagerechten sind."
+        ],
+        "tips": [
+          "Lass die Ellenbogen nicht nach außen oder vorne wandern.",
+          "Halte die Handgelenke gerade."
+        ]
+      },
+      "hr": {
+        "name": "Potisak za triceps na sajli",
+        "description": "Potisak ravnom šipkom na sajli koji izolira triceps i omogućuje stabilno, teže opterećenje.",
+        "instructions": "Laktove drži čvrsto uz bokove. Potisni šipku prema dolje dok ruke nisu ispružene i polako je pusti gore bez pomicanja ramena.",
+        "steps": [
+          "Zakači ravnu šipku na gornju sajlu i uhvati je nathvatom otprilike u širini ramena.",
+          "Stani uspravno, blago nagnut naprijed, s laktovima uz bokove.",
+          "Potisni šipku prema dolje dok ruke nisu potpuno ispružene.",
+          "Na dnu stisni triceps.",
+          "Polako pusti šipku gore dok podlaktice nisu malo iznad vodoravnog položaja."
+        ],
+        "tips": [
+          "Ne puštaj laktove da se šire u stranu ili idu naprijed.",
+          "Zapešća drži ravnima."
+        ]
+      }
+    }
+  },
+  {
+    "slug": "romanian-deadlift",
+    "primary_muscle": "hamstrings",
+    "secondary_muscles": ["glutes", "lower_back"],
+    "equipment": "barbell",
+    "difficulty": "intermediate",
+    "mechanics": "compound",
+    "tracking_type": "reps",
+    "translations": {
+      "en": {
+        "name": "Romanian Deadlift",
+        "description": "A hip-hinge movement that stretches and strengthens the hamstrings and glutes.",
+        "instructions": "Push your hips back with soft knees while keeping the bar close to your legs. Lower until you feel a strong hamstring stretch, then drive your hips forward to stand tall.",
+        "steps": [
+          "Stand tall holding the bar at hip level with an overhand grip.",
+          "Unlock your knees slightly and brace your core.",
+          "Push your hips back and slide the bar down your thighs.",
+          "Stop when you feel a deep stretch in your hamstrings, usually around mid shin.",
+          "Drive your hips forward and squeeze your glutes to return to standing."
+        ],
+        "tips": [
+          "Keep your back flat; stop the descent before it starts to round.",
+          "This is a hinge, not a squat, so keep the knee bend small."
+        ]
+      },
+      "de": {
+        "name": "Rumänisches Kreuzheben",
+        "description": "Eine Hüftbeuge-Übung, die hintere Oberschenkel und Gesäß dehnt und kräftigt.",
+        "instructions": "Schieb die Hüfte mit leicht gebeugten Knien nach hinten und halte die Stange nah an den Beinen. Geh runter, bis du eine starke Dehnung hinten im Oberschenkel spürst, und schieb dann die Hüfte nach vorne, bis du aufrecht stehst.",
+        "steps": [
+          "Steh aufrecht und halte die Stange im Obergriff auf Hüfthöhe.",
+          "Beug die Knie leicht und spann den Rumpf an.",
+          "Schieb die Hüfte nach hinten und lass die Stange an den Oberschenkeln entlang nach unten gleiten.",
+          "Stopp, wenn du eine tiefe Dehnung in den hinteren Oberschenkeln spürst, meist etwa auf Schienbeinmitte.",
+          "Schieb die Hüfte nach vorne und spann das Gesäß an, um wieder aufrecht zu stehen."
+        ],
+        "tips": [
+          "Halte den Rücken gerade und stopp, bevor er rund wird.",
+          "Das ist eine Hüftbeuge, keine Kniebeuge, also beug die Knie nur wenig."
+        ]
+      },
+      "hr": {
+        "name": "Rumunjsko mrtvo dizanje",
+        "description": "Vježba pregiba u kukovima koja isteže i jača stražnju ložu i gluteuse.",
+        "instructions": "Uz blago savijena koljena gurni kukove unatrag i drži šipku blizu nogu. Spuštaj se dok ne osjetiš snažno istezanje stražnje lože, a zatim gurni kukove naprijed i uspravi se.",
+        "steps": [
+          "Stani uspravno i drži šipku nathvatom u visini kukova.",
+          "Lagano otključaj koljena i zategni trup.",
+          "Gurni kukove unatrag i spuštaj šipku niz bedra.",
+          "Stani kad osjetiš duboko istezanje stražnje lože, obično oko sredine potkoljenice.",
+          "Gurni kukove naprijed i stisni gluteuse da se vratiš u uspravan položaj."
+        ],
+        "tips": [
+          "Leđa drži ravnima i zaustavi spuštanje prije nego se počnu zaobljavati.",
+          "Ovo je pregib u kukovima, a ne čučanj, pa koljena savijaj samo malo."
+        ]
+      }
+    }
+  },
+  {
+    "slug": "leg-press",
+    "primary_muscle": "quads",
+    "secondary_muscles": ["glutes", "hamstrings"],
+    "equipment": "machine",
+    "difficulty": "beginner",
+    "mechanics": "compound",
+    "tracking_type": "reps",
+    "translations": {
+      "en": {
+        "name": "Leg Press",
+        "description": "A machine press that lets you load the quads and glutes heavily with a stable back position.",
+        "instructions": "Place your feet shoulder-width apart on the platform and keep your back flat against the pad. Lower the sled under control and press it back up without locking your knees.",
+        "steps": [
+          "Sit in the machine with your back and hips flat against the pad.",
+          "Place your feet shoulder-width apart in the middle of the platform.",
+          "Release the safety handles and straighten your legs without locking out.",
+          "Lower the platform by bending your knees toward your chest.",
+          "Press through your whole foot to return to the start."
+        ],
+        "tips": [
+          "Don't let your lower back or hips lift off the seat at the bottom.",
+          "Keep your knees tracking in line with your toes."
+        ]
+      },
+      "de": {
+        "name": "Beinpresse",
+        "description": "Eine Druckübung an der Maschine, mit der du Quadrizeps und Gesäß schwer belasten kannst, während dein Rücken stabil bleibt.",
+        "instructions": "Stell die Füße schulterbreit auf die Plattform und halte den Rücken flach an der Lehne. Senke den Schlitten kontrolliert ab und drück ihn wieder hoch, ohne die Knie durchzudrücken.",
+        "steps": [
+          "Setz dich in die Maschine, Rücken und Becken flach an der Lehne.",
+          "Stell die Füße schulterbreit in die Mitte der Plattform.",
+          "Löse die Sicherung und streck die Beine, ohne sie durchzudrücken.",
+          "Senke die Plattform, indem du die Knie Richtung Brust beugst.",
+          "Drück dich über den ganzen Fuß zurück in die Ausgangsposition."
+        ],
+        "tips": [
+          "Lass unten weder den unteren Rücken noch das Becken vom Sitz abheben.",
+          "Halte die Knie in einer Linie mit den Zehen."
+        ]
+      },
+      "hr": {
+        "name": "Nožni potisak",
+        "description": "Potisak na spravi kojim možeš jako opteretiti kvadricepse i gluteuse uz stabilan položaj leđa.",
+        "instructions": "Postavi stopala u širini ramena na platformu, a leđa drži ravno uz naslon. Kontrolirano spusti platformu i potisni je natrag bez zaključavanja koljena.",
+        "steps": [
+          "Sjedni u spravu s leđima i kukovima ravno uz naslon.",
+          "Postavi stopala u širini ramena na sredinu platforme.",
+          "Otpusti sigurnosne ručke i ispruži noge bez zaključavanja koljena.",
+          "Spusti platformu savijanjem koljena prema prsima.",
+          "Odgurni se kroz cijelo stopalo natrag na početak."
+        ],
+        "tips": [
+          "Na dnu ne dopusti da se donji dio leđa ili kukovi odvoje od sjedala.",
+          "Koljena neka prate smjer prstiju."
+        ]
+      }
+    }
+  },
+  {
+    "slug": "hack-squat",
+    "primary_muscle": "quads",
+    "secondary_muscles": ["glutes"],
+    "equipment": "machine",
+    "difficulty": "intermediate",
+    "mechanics": "compound",
+    "tracking_type": "reps",
+    "translations": {
+      "en": {
+        "name": "Hack Squat",
+        "description": "A machine squat on an angled sled that puts strong emphasis on the quads.",
+        "instructions": "Keep your back and shoulders against the pads throughout. Squat down to a controlled depth and drive back up through your whole foot.",
+        "steps": [
+          "Step into the machine with your back against the pad and shoulders under the pads.",
+          "Place your feet shoulder-width apart on the platform.",
+          "Release the safety handles and brace your core.",
+          "Bend your knees and lower yourself as deep as you can control.",
+          "Push through your whole foot to return to the top."
+        ],
+        "tips": [
+          "Don't let your heels lift off the platform.",
+          "Avoid slamming into a hard lockout at the top."
+        ]
+      },
+      "de": {
+        "name": "Hackenschmidt-Kniebeuge",
+        "description": "Eine Kniebeuge an der Maschine auf einem schrägen Schlitten, die den Quadrizeps stark betont.",
+        "instructions": "Halte Rücken und Schultern die ganze Zeit an den Polstern. Geh kontrolliert in die Tiefe und drück dich über den ganzen Fuß wieder hoch.",
+        "steps": [
+          "Stell dich in die Maschine, den Rücken an der Lehne und die Schultern unter den Polstern.",
+          "Stell die Füße schulterbreit auf die Plattform.",
+          "Löse die Sicherung und spann den Rumpf an.",
+          "Beug die Knie und geh so tief, wie du es kontrollieren kannst.",
+          "Drück dich über den ganzen Fuß zurück nach oben."
+        ],
+        "tips": [
+          "Lass die Fersen nicht von der Plattform abheben.",
+          "Drück oben die Knie nicht hart durch."
+        ]
+      },
+      "hr": {
+        "name": "Hack čučanj",
+        "description": "Čučanj na spravi s kosim saonicama koji snažno naglašava kvadricepse.",
+        "instructions": "Leđa i ramena drži uz jastučiće cijelo vrijeme. Spusti se do dubine koju kontroliraš i odgurni se kroz cijelo stopalo.",
+        "steps": [
+          "Uđi u spravu s leđima uz naslon i ramenima ispod jastučića.",
+          "Postavi stopala u širini ramena na platformu.",
+          "Otpusti sigurnosne ručke i zategni trup.",
+          "Savij koljena i spusti se onoliko duboko koliko možeš kontrolirati.",
+          "Odgurni se kroz cijelo stopalo natrag na vrh."
+        ],
+        "tips": [
+          "Ne podiži pete s platforme.",
+          "Na vrhu ne zaključavaj koljena naglo."
+        ]
+      }
+    }
+  },
+  {
+    "slug": "bulgarian-split-squat",
+    "primary_muscle": "quads",
+    "secondary_muscles": ["glutes", "hamstrings"],
+    "equipment": "dumbbell",
+    "difficulty": "intermediate",
+    "mechanics": "compound",
+    "tracking_type": "reps",
+    "translations": {
+      "en": {
+        "name": "Bulgarian Split Squat",
+        "description": "A single-leg squat with the rear foot elevated that builds the quads and glutes and improves balance.",
+        "instructions": "Rest your rear foot on a bench and keep most of your weight on the front leg. Lower straight down until your back knee nears the floor, then push up through your front foot.",
+        "steps": [
+          "Stand in front of a bench holding a dumbbell in each hand.",
+          "Place the top of your rear foot on the bench behind you.",
+          "Find a stance where your front foot is far enough forward to stay flat.",
+          "Lower your body straight down until your back knee is just above the floor.",
+          "Push through your front foot to return to the start, then switch legs after the set."
+        ],
+        "tips": [
+          "Keep your front knee in line with your toes.",
+          "Start with bodyweight until your balance feels solid."
+        ]
+      },
+      "de": {
+        "name": "Bulgarische Kniebeuge",
+        "description": "Eine einbeinige Kniebeuge mit erhöhtem hinterem Fuß, die Quadrizeps und Gesäß aufbaut und dein Gleichgewicht verbessert.",
+        "instructions": "Leg den hinteren Fuß auf eine Bank und belaste vor allem das vordere Bein. Geh gerade nach unten, bis das hintere Knie fast den Boden berührt, und drück dich über den vorderen Fuß wieder hoch.",
+        "steps": [
+          "Stell dich mit je einer Hantel in der Hand vor eine Bank.",
+          "Leg den Spann deines hinteren Fußes auf die Bank hinter dir.",
+          "Such dir einen Stand, bei dem der vordere Fuß weit genug vorne steht und flach bleibt.",
+          "Senk deinen Körper gerade nach unten, bis das hintere Knie knapp über dem Boden ist.",
+          "Drück dich über den vorderen Fuß zurück nach oben und wechsle nach dem Satz das Bein."
+        ],
+        "tips": [
+          "Halte das vordere Knie in einer Linie mit den Zehen.",
+          "Fang ohne Gewicht an, bis dein Gleichgewicht sicher ist."
+        ]
+      },
+      "hr": {
+        "name": "Bugarski čučanj",
+        "description": "Jednonožni čučanj s povišenim stražnjim stopalom koji razvija kvadricepse i gluteuse te poboljšava ravnotežu.",
+        "instructions": "Osloni stražnje stopalo na klupu i većinu težine drži na prednjoj nozi. Spusti se ravno dolje dok stražnje koljeno ne bude blizu poda, a zatim se odgurni prednjim stopalom.",
+        "steps": [
+          "Stani ispred klupe s bučicom u svakoj ruci.",
+          "Postavi gornji dio stražnjeg stopala na klupu iza sebe.",
+          "Nađi stav u kojem je prednje stopalo dovoljno naprijed da ostane ravno na podu.",
+          "Spusti tijelo ravno dolje dok stražnje koljeno nije malo iznad poda.",
+          "Odgurni se prednjim stopalom natrag na početak, a nakon serije promijeni nogu."
+        ],
+        "tips": [
+          "Prednje koljeno neka prati smjer prstiju.",
+          "Počni bez utega dok ti ravnoteža ne postane stabilna."
+        ]
+      }
+    }
+  },
+  {
+    "slug": "walking-lunge",
+    "primary_muscle": "quads",
+    "secondary_muscles": ["glutes", "hamstrings"],
+    "equipment": "dumbbell",
+    "difficulty": "beginner",
+    "mechanics": "compound",
+    "tracking_type": "reps",
+    "translations": {
+      "en": {
+        "name": "Dumbbell Walking Lunge",
+        "description": "A dynamic lunge variation that trains the quads and glutes while challenging balance and coordination.",
+        "instructions": "Take a long step forward and lower your back knee toward the floor. Push through your front foot and step straight into the next lunge.",
+        "steps": [
+          "Stand tall holding a dumbbell in each hand at your sides.",
+          "Take a long step forward with one leg.",
+          "Lower your hips until your back knee is just above the floor.",
+          "Push through your front heel and bring your back foot forward into the next step.",
+          "Keep alternating legs for the set number of reps."
+        ],
+        "tips": [
+          "Keep your torso upright and your core braced.",
+          "Don't let your front knee collapse inward."
+        ]
+      },
+      "de": {
+        "name": "Ausfallschritte im Gehen mit Kurzhanteln",
+        "description": "Eine dynamische Ausfallschritt-Variante, die Quadrizeps und Gesäß trainiert und Gleichgewicht sowie Koordination fordert.",
+        "instructions": "Mach einen großen Schritt nach vorne und senk das hintere Knie Richtung Boden. Drück dich über den vorderen Fuß ab und geh direkt in den nächsten Ausfallschritt.",
+        "steps": [
+          "Steh aufrecht mit je einer Hantel seitlich in den Händen.",
+          "Mach mit einem Bein einen großen Schritt nach vorne.",
+          "Senk die Hüfte, bis das hintere Knie knapp über dem Boden ist.",
+          "Drück dich über die vordere Ferse ab und bring den hinteren Fuß nach vorne in den nächsten Schritt.",
+          "Wechsle die Beine, bis du deine Wiederholungen geschafft hast."
+        ],
+        "tips": [
+          "Halte den Oberkörper aufrecht und den Rumpf angespannt.",
+          "Lass das vordere Knie nicht nach innen kippen."
+        ]
+      },
+      "hr": {
+        "name": "Iskoraci u hodu s bučicama",
+        "description": "Dinamična varijanta iskoraka koja trenira kvadricepse i gluteuse te izaziva ravnotežu i koordinaciju.",
+        "instructions": "Napravi dugi korak naprijed i spusti stražnje koljeno prema podu. Odgurni se prednjim stopalom i odmah kreni u sljedeći iskorak.",
+        "steps": [
+          "Stani uspravno s bučicom u svakoj ruci uz bokove.",
+          "Napravi dugi korak naprijed jednom nogom.",
+          "Spusti kukove dok stražnje koljeno nije malo iznad poda.",
+          "Odgurni se prednjom petom i dovedi stražnju nogu naprijed u sljedeći korak.",
+          "Izmjenjuj noge do zadanog broja ponavljanja."
+        ],
+        "tips": [
+          "Trup drži uspravno i zategnuto.",
+          "Ne dopusti da ti prednje koljeno pada prema unutra."
+        ]
+      }
+    }
+  },
+  {
+    "slug": "hip-thrust",
+    "primary_muscle": "glutes",
+    "secondary_muscles": ["hamstrings"],
+    "equipment": "barbell",
+    "difficulty": "intermediate",
+    "mechanics": "compound",
+    "tracking_type": "reps",
+    "translations": {
+      "en": {
+        "name": "Barbell Hip Thrust",
+        "description": "A hip extension exercise that loads the glutes directly and is one of the best glute builders.",
+        "instructions": "Rest your upper back on a bench with the bar over your hips. Drive your hips up until your body is in line from shoulders to knees, then lower under control.",
+        "steps": [
+          "Sit on the floor with your upper back against a bench and a padded bar over your hips.",
+          "Plant your feet flat, about hip-width apart, with knees bent.",
+          "Tuck your chin slightly and brace your core.",
+          "Drive through your heels and lift your hips until your thighs are parallel to the floor.",
+          "Squeeze your glutes at the top, then lower your hips slowly."
+        ],
+        "tips": [
+          "Don't overarch your lower back at the top.",
+          "Use a bar pad to protect your hips."
+        ]
+      },
+      "de": {
+        "name": "Hip Thrust mit Langhantel",
+        "description": "Eine Hüftstreckübung, die das Gesäß direkt belastet und zu den besten Übungen für den Po gehört.",
+        "instructions": "Leg den oberen Rücken auf eine Bank und die Stange über die Hüfte. Drück die Hüfte hoch, bis Schultern und Knie in einer Linie sind, und senk sie kontrolliert ab.",
+        "steps": [
+          "Setz dich auf den Boden, den oberen Rücken an einer Bank und eine gepolsterte Stange über der Hüfte.",
+          "Stell die Füße etwa hüftbreit flach auf, die Knie gebeugt.",
+          "Zieh das Kinn leicht an und spann den Rumpf an.",
+          "Drück dich über die Fersen hoch, bis deine Oberschenkel parallel zum Boden sind.",
+          "Spann oben das Gesäß an und senk die Hüfte langsam ab."
+        ],
+        "tips": [
+          "Geh oben nicht ins Hohlkreuz.",
+          "Nutz ein Polster für die Stange, um deine Hüfte zu schützen."
+        ]
+      },
+      "hr": {
+        "name": "Hip thrust sa šipkom",
+        "description": "Vježba ekstenzije kukova koja izravno opterećuje gluteuse i jedna je od najboljih vježbi za stražnjicu.",
+        "instructions": "Osloni gornji dio leđa na klupu sa šipkom preko kukova. Podigni kukove dok tijelo nije u liniji od ramena do koljena, a zatim ih kontrolirano spusti.",
+        "steps": [
+          "Sjedni na pod s gornjim dijelom leđa uz klupu i obloženom šipkom preko kukova.",
+          "Stopala postavi ravno na pod, otprilike u širini kukova, sa savijenim koljenima.",
+          "Lagano uvuci bradu i zategni trup.",
+          "Odgurni se petama i podigni kukove dok bedra nisu paralelna s podom.",
+          "Na vrhu stisni gluteuse, a zatim polako spusti kukove."
+        ],
+        "tips": [
+          "Na vrhu ne prenaglašavaj luk u donjem dijelu leđa.",
+          "Koristi jastučić za šipku da zaštitiš kukove."
+        ]
+      }
+    }
+  },
+  {
+    "slug": "lying-leg-curl",
+    "primary_muscle": "hamstrings",
+    "secondary_muscles": ["calves"],
+    "equipment": "machine",
+    "difficulty": "beginner",
+    "mechanics": "isolation",
+    "tracking_type": "reps",
+    "translations": {
+      "en": {
+        "name": "Lying Leg Curl",
+        "description": "A machine isolation exercise that targets the hamstrings through knee flexion.",
+        "instructions": "Lie face down with the pad just above your heels. Curl your heels toward your glutes and lower the weight slowly.",
+        "steps": [
+          "Lie face down on the machine with your knees just off the edge of the bench.",
+          "Position the pad on the back of your lower legs just above your heels.",
+          "Hold the handles and press your hips into the bench.",
+          "Curl your heels toward your glutes as far as you can.",
+          "Lower the weight slowly until your legs are almost straight."
+        ],
+        "tips": [
+          "Don't let your hips lift off the bench.",
+          "Control the lowering phase instead of letting the weight drop."
+        ]
+      },
+      "de": {
+        "name": "Liegender Beinbeuger",
+        "description": "Eine Isolationsübung an der Maschine, die die hinteren Oberschenkel über das Beugen der Knie trainiert.",
+        "instructions": "Leg dich auf den Bauch, das Polster knapp über den Fersen. Zieh die Fersen Richtung Gesäß und senk das Gewicht langsam ab.",
+        "steps": [
+          "Leg dich bäuchlings auf die Maschine, die Knie knapp über der Bankkante.",
+          "Platzier das Polster hinten an den Unterschenkeln knapp über den Fersen.",
+          "Halt dich an den Griffen fest und drück die Hüfte in die Bank.",
+          "Zieh die Fersen so weit wie möglich Richtung Gesäß.",
+          "Senk das Gewicht langsam, bis deine Beine fast gestreckt sind."
+        ],
+        "tips": [
+          "Lass die Hüfte nicht von der Bank abheben.",
+          "Kontrollier das Absenken, statt das Gewicht fallen zu lassen."
+        ]
+      },
+      "hr": {
+        "name": "Ležeći pregib nogu",
+        "description": "Izolacijska vježba na spravi koja cilja stražnju ložu kroz savijanje koljena.",
+        "instructions": "Lezi na trbuh s jastučićem odmah iznad peta. Privuci pete prema gluteusima i polako spusti teret.",
+        "steps": [
+          "Lezi na trbuh na spravu tako da su ti koljena malo iza ruba klupe.",
+          "Postavi jastučić na stražnju stranu potkoljenica, odmah iznad peta.",
+          "Uhvati ručke i pritisni kukove u klupu.",
+          "Privuci pete prema gluteusima koliko god možeš.",
+          "Polako spusti teret dok noge nisu gotovo ispružene."
+        ],
+        "tips": [
+          "Ne podiži kukove s klupe.",
+          "Kontroliraj spuštanje umjesto da pustiš teret da padne."
+        ]
+      }
+    }
+  },
+  {
+    "slug": "seated-calf-raise",
+    "primary_muscle": "calves",
+    "secondary_muscles": [],
+    "equipment": "machine",
+    "difficulty": "beginner",
+    "mechanics": "isolation",
+    "tracking_type": "reps",
+    "translations": {
+      "en": {
+        "name": "Seated Calf Raise",
+        "description": "A seated machine exercise with bent knees that emphasizes the soleus, the deeper calf muscle.",
+        "instructions": "Sit with the pad on your lower thighs and the balls of your feet on the platform. Lower your heels into a full stretch and rise as high as you can onto your toes.",
+        "steps": [
+          "Sit in the machine and place the balls of your feet on the platform.",
+          "Adjust the pad so it rests firmly on your lower thighs.",
+          "Release the safety lever.",
+          "Lower your heels slowly until you feel a deep stretch in your calves.",
+          "Push up onto your toes as high as possible and pause briefly at the top."
+        ],
+        "tips": [
+          "Don't bounce at the bottom of the movement.",
+          "Use a full range of motion rather than short, fast reps."
+        ]
+      },
+      "de": {
+        "name": "Sitzendes Wadenheben",
+        "description": "Eine Maschinenübung im Sitzen mit gebeugten Knien, die vor allem den Schollenmuskel, also die tiefere Wadenmuskulatur, trainiert.",
+        "instructions": "Setz dich so hin, dass das Polster auf den unteren Oberschenkeln liegt und die Fußballen auf der Plattform stehen. Senk die Fersen in eine volle Dehnung und drück dich so hoch wie möglich auf die Zehenspitzen.",
+        "steps": [
+          "Setz dich in die Maschine und stell die Fußballen auf die Plattform.",
+          "Stell das Polster so ein, dass es fest auf deinen unteren Oberschenkeln liegt.",
+          "Löse den Sicherungshebel.",
+          "Senk die Fersen langsam, bis du eine tiefe Dehnung in den Waden spürst.",
+          "Drück dich so hoch wie möglich auf die Zehenspitzen und halte oben kurz."
+        ],
+        "tips": [
+          "Federe unten nicht ab.",
+          "Nutz den vollen Bewegungsumfang statt kurzer, schneller Wiederholungen."
+        ]
+      },
+      "hr": {
+        "name": "Sjedeće podizanje na prste",
+        "description": "Vježba na spravi u sjedećem položaju sa savijenim koljenima koja naglašava soleus, dublji mišić lista.",
+        "instructions": "Sjedni s jastučićem na donjem dijelu bedara i jastučićima stopala na platformi. Spusti pete u puno istezanje i podigni se na prste što više možeš.",
+        "steps": [
+          "Sjedni u spravu i postavi prednji dio stopala na platformu.",
+          "Namjesti jastučić tako da čvrsto leži na donjem dijelu bedara.",
+          "Otpusti sigurnosnu polugu.",
+          "Polako spusti pete dok ne osjetiš duboko istezanje u listovima.",
+          "Podigni se na prste što više možeš i kratko zastani na vrhu."
+        ],
+        "tips": [
+          "Ne odbijaj se na dnu pokreta.",
+          "Koristi puni opseg pokreta umjesto kratkih, brzih ponavljanja."
+        ]
+      }
+    }
+  },
+  {
+    "slug": "standing-calf-raise",
+    "primary_muscle": "calves",
+    "secondary_muscles": [],
+    "equipment": "machine",
+    "difficulty": "beginner",
+    "mechanics": "isolation",
+    "tracking_type": "reps",
+    "translations": {
+      "en": {
+        "name": "Standing Calf Raise",
+        "description": "A standing machine exercise with straight knees that targets the gastrocnemius, the larger visible calf muscle.",
+        "instructions": "Stand with the balls of your feet on the platform and your knees straight but not locked. Lower your heels into a stretch and rise as high as you can.",
+        "steps": [
+          "Step under the shoulder pads and place the balls of your feet on the platform edge.",
+          "Stand tall with your knees straight but soft.",
+          "Lower your heels slowly below the platform until you feel a stretch.",
+          "Rise onto your toes as high as possible.",
+          "Pause and squeeze your calves at the top before lowering again."
+        ],
+        "tips": [
+          "Don't bend your knees to help push the weight.",
+          "Pause briefly at the bottom to remove the bounce."
+        ]
+      },
+      "de": {
+        "name": "Stehendes Wadenheben",
+        "description": "Eine Maschinenübung im Stehen mit gestreckten Knien, die den Zwillingswadenmuskel, also den größeren sichtbaren Wadenmuskel, trainiert.",
+        "instructions": "Stell dich mit den Fußballen auf die Plattform, die Knie gestreckt, aber nicht durchgedrückt. Senk die Fersen in die Dehnung und drück dich so hoch wie möglich.",
+        "steps": [
+          "Stell dich unter die Schulterpolster und die Fußballen auf die Kante der Plattform.",
+          "Steh aufrecht mit gestreckten, aber lockeren Knien.",
+          "Senk die Fersen langsam unter die Plattform, bis du eine Dehnung spürst.",
+          "Drück dich so hoch wie möglich auf die Zehenspitzen.",
+          "Halte oben kurz, spann die Waden an und senk dich dann wieder ab."
+        ],
+        "tips": [
+          "Beug die Knie nicht, um das Gewicht mitzudrücken.",
+          "Halte unten kurz inne, damit du nicht abfederst."
+        ]
+      },
+      "hr": {
+        "name": "Stojeće podizanje na prste",
+        "description": "Vježba na spravi u stojećem položaju s ispruženim koljenima koja cilja gastroknemius, veći vidljivi mišić lista.",
+        "instructions": "Stani jastučićima stopala na platformu s ispruženim, ali ne zaključanim koljenima. Spusti pete u istezanje i podigni se što više možeš.",
+        "steps": [
+          "Stani ispod jastučića za ramena i postavi prednji dio stopala na rub platforme.",
+          "Stani uspravno s ispruženim, ali opuštenim koljenima.",
+          "Polako spusti pete ispod razine platforme dok ne osjetiš istezanje.",
+          "Podigni se na prste što više možeš.",
+          "Na vrhu zastani i stisni listove prije ponovnog spuštanja."
+        ],
+        "tips": [
+          "Ne savijaj koljena da si pomogneš potisnuti teret.",
+          "Kratko zastani na dnu da izbjegneš odbijanje."
+        ]
+      }
+    }
+  },
+  {
+    "slug": "pull-up",
+    "primary_muscle": "back",
+    "secondary_muscles": ["biceps", "forearms"],
+    "equipment": "bodyweight",
+    "difficulty": "intermediate",
+    "mechanics": "compound",
+    "tracking_type": "reps",
+    "translations": {
+      "en": {
+        "name": "Pull-Up",
+        "description": "A bodyweight vertical pull with an overhand grip that builds a wide, strong back.",
+        "instructions": "Hang from the bar with an overhand grip slightly wider than your shoulders. Pull your chest toward the bar by driving your elbows down, then lower yourself fully under control.",
+        "steps": [
+          "Grab the bar with an overhand grip slightly wider than shoulder width.",
+          "Hang with your arms straight and your core braced.",
+          "Pull your shoulder blades down and back to start the movement.",
+          "Pull yourself up until your chin clears the bar.",
+          "Lower yourself slowly until your arms are straight again."
+        ],
+        "tips": [
+          "Avoid kipping or swinging your legs.",
+          "Use a band or assisted machine if you can't do full reps yet."
+        ]
+      },
+      "de": {
+        "name": "Klimmzug",
+        "description": "Ein vertikaler Zug mit dem eigenen Körpergewicht im Obergriff, der einen breiten, starken Rücken aufbaut.",
+        "instructions": "Häng dich im Obergriff etwas breiter als schulterbreit an die Stange. Zieh die Brust Richtung Stange, indem du die Ellenbogen nach unten führst, und lass dich kontrolliert ganz ab.",
+        "steps": [
+          "Greif die Stange im Obergriff etwas breiter als schulterbreit.",
+          "Häng mit gestreckten Armen und angespanntem Rumpf.",
+          "Zieh die Schulterblätter nach unten und hinten, um die Bewegung zu starten.",
+          "Zieh dich hoch, bis dein Kinn über der Stange ist.",
+          "Lass dich langsam ab, bis deine Arme wieder gestreckt sind."
+        ],
+        "tips": [
+          "Vermeide Schwung oder Kipping mit den Beinen.",
+          "Nimm ein Band oder die Klimmzugmaschine, wenn du noch keine vollen Wiederholungen schaffst."
+        ]
+      },
+      "hr": {
+        "name": "Zgib",
+        "description": "Vertikalno povlačenje vlastitom težinom nathvatom koje razvija široka i snažna leđa.",
+        "instructions": "Objesi se na šipku nathvatom malo širim od ramena. Povuci prsa prema šipki vodeći laktove prema dolje, a zatim se kontrolirano spusti do kraja.",
+        "steps": [
+          "Uhvati šipku nathvatom malo šire od širine ramena.",
+          "Visi s ispruženim rukama i zategnutim trupom.",
+          "Povuci lopatice prema dolje i natrag da započneš pokret.",
+          "Podigni se dok ti brada ne prijeđe šipku.",
+          "Polako se spusti dok ruke ponovno nisu ispružene."
+        ],
+        "tips": [
+          "Izbjegavaj zamahivanje nogama.",
+          "Koristi elastičnu traku ili spravu za potpomognute zgibove ako još ne možeš napraviti puna ponavljanja."
+        ]
+      }
+    }
+  },
+  {
+    "slug": "chin-up",
+    "primary_muscle": "back",
+    "secondary_muscles": ["biceps"],
+    "equipment": "bodyweight",
+    "difficulty": "intermediate",
+    "mechanics": "compound",
+    "tracking_type": "reps",
+    "translations": {
+      "en": {
+        "name": "Chin-Up",
+        "description": "A bodyweight vertical pull with an underhand grip that trains the lats with extra emphasis on the biceps.",
+        "instructions": "Hang from the bar with an underhand, shoulder-width grip. Pull your chin over the bar while keeping your body still, then lower yourself all the way down.",
+        "steps": [
+          "Grab the bar with an underhand grip about shoulder-width apart.",
+          "Hang with straight arms and your legs together.",
+          "Brace your core and pull your shoulders down.",
+          "Pull yourself up until your chin is over the bar.",
+          "Lower yourself under control until your arms are fully extended."
+        ],
+        "tips": [
+          "Don't cut the range of motion short at the bottom.",
+          "Keep your body from swinging between reps."
+        ]
+      },
+      "de": {
+        "name": "Klimmzug im Untergriff",
+        "description": "Ein vertikaler Zug mit dem eigenen Körpergewicht im Untergriff, der den Latissimus trainiert und den Bizeps stärker einbindet.",
+        "instructions": "Häng dich im schulterbreiten Untergriff an die Stange. Zieh das Kinn über die Stange, ohne den Körper zu schwingen, und lass dich ganz nach unten ab.",
+        "steps": [
+          "Greif die Stange im Untergriff etwa schulterbreit.",
+          "Häng mit gestreckten Armen und geschlossenen Beinen.",
+          "Spann den Rumpf an und zieh die Schultern nach unten.",
+          "Zieh dich hoch, bis dein Kinn über der Stange ist.",
+          "Lass dich kontrolliert ab, bis deine Arme ganz gestreckt sind."
+        ],
+        "tips": [
+          "Verkürz die Bewegung unten nicht.",
+          "Lass deinen Körper zwischen den Wiederholungen nicht schwingen."
+        ]
+      },
+      "hr": {
+        "name": "Zgib pothvatom",
+        "description": "Vertikalno povlačenje vlastitom težinom pothvatom koje trenira latisimuse uz dodatni naglasak na biceps.",
+        "instructions": "Objesi se na šipku pothvatom u širini ramena. Podigni bradu iznad šipke bez njihanja tijela, a zatim se spusti do kraja.",
+        "steps": [
+          "Uhvati šipku pothvatom otprilike u širini ramena.",
+          "Visi s ispruženim rukama i spojenim nogama.",
+          "Zategni trup i povuci ramena prema dolje.",
+          "Podigni se dok ti brada ne bude iznad šipke.",
+          "Kontrolirano se spusti dok ruke nisu potpuno ispružene."
+        ],
+        "tips": [
+          "Ne skraćuj opseg pokreta na dnu.",
+          "Ne dopusti da se tijelo njiše između ponavljanja."
+        ]
+      }
+    }
+  },
+  {
+    "slug": "seated-cable-row",
+    "primary_muscle": "back",
+    "secondary_muscles": ["biceps", "traps"],
+    "equipment": "cable",
+    "difficulty": "beginner",
+    "mechanics": "compound",
+    "tracking_type": "reps",
+    "translations": {
+      "en": {
+        "name": "Seated Cable Row",
+        "description": "A horizontal cable pull that builds the mid back and lats with steady tension.",
+        "instructions": "Sit tall with a slight bend in your knees and a neutral spine. Pull the handle to your stomach by driving your elbows back, then let your arms extend slowly.",
+        "steps": [
+          "Sit at the row station with your feet on the platform and knees slightly bent.",
+          "Grab the handle and sit upright with your arms extended.",
+          "Brace your core and keep your chest up.",
+          "Pull the handle toward your stomach, squeezing your shoulder blades together.",
+          "Extend your arms slowly back to the start without rounding your back."
+        ],
+        "tips": [
+          "Don't rock your torso back and forth to move the weight.",
+          "Keep your shoulders down, away from your ears."
+        ]
+      },
+      "de": {
+        "name": "Rudern am Kabelzug im Sitzen",
+        "description": "Ein horizontaler Zug am Kabel, der den mittleren Rücken und den Latissimus mit gleichmäßiger Spannung aufbaut.",
+        "instructions": "Sitz aufrecht mit leicht gebeugten Knien und neutraler Wirbelsäule. Zieh den Griff zum Bauch, indem du die Ellenbogen nach hinten führst, und lass die Arme langsam wieder nach vorne.",
+        "steps": [
+          "Setz dich an die Ruderstation, die Füße auf der Plattform und die Knie leicht gebeugt.",
+          "Greif den Griff und sitz mit gestreckten Armen aufrecht.",
+          "Spann den Rumpf an und halte die Brust oben.",
+          "Zieh den Griff zum Bauch und drück die Schulterblätter zusammen.",
+          "Streck die Arme langsam zurück nach vorne, ohne den Rücken rund zu machen."
+        ],
+        "tips": [
+          "Schaukel nicht mit dem Oberkörper vor und zurück.",
+          "Halte die Schultern unten, weg von den Ohren."
+        ]
+      },
+      "hr": {
+        "name": "Sjedeće veslanje na sajli",
+        "description": "Horizontalno povlačenje na sajli koje uz stalnu napetost razvija srednji dio leđa i latisimuse.",
+        "instructions": "Sjedi uspravno s blago savijenim koljenima i neutralnim leđima. Povuci ručku prema trbuhu vodeći laktove unatrag, a zatim polako ispruži ruke.",
+        "steps": [
+          "Sjedni na spravu za veslanje sa stopalima na platformi i blago savijenim koljenima.",
+          "Uhvati ručku i sjedi uspravno s ispruženim rukama.",
+          "Zategni trup i drži prsa podignuta.",
+          "Povuci ručku prema trbuhu i stisni lopatice.",
+          "Polako ispruži ruke natrag na početak bez zaobljavanja leđa."
+        ],
+        "tips": [
+          "Ne ljuljaj se trupom naprijed-natrag da pomakneš teret.",
+          "Ramena drži spuštena, daleko od ušiju."
+        ]
+      }
+    }
+  },
+  {
+    "slug": "one-arm-dumbbell-row",
+    "primary_muscle": "back",
+    "secondary_muscles": ["biceps", "shoulders"],
+    "equipment": "dumbbell",
+    "difficulty": "beginner",
+    "mechanics": "compound",
+    "tracking_type": "reps",
+    "translations": {
+      "en": {
+        "name": "One-Arm Dumbbell Row",
+        "description": "A supported single-arm row that builds the lats and mid back and helps fix side-to-side imbalances.",
+        "instructions": "Support yourself on a bench with a flat back. Row the dumbbell toward your hip by driving your elbow back, then lower it to a full stretch.",
+        "steps": [
+          "Place one knee and the same-side hand on a flat bench.",
+          "Hold a dumbbell in your free hand with your arm hanging straight down.",
+          "Keep your back flat and parallel to the floor.",
+          "Pull the dumbbell toward your hip, keeping your elbow close to your body.",
+          "Lower it slowly to a full stretch and switch sides after the set."
+        ],
+        "tips": [
+          "Don't rotate your torso to lift the weight.",
+          "Think about pulling with your elbow, not your hand."
+        ]
+      },
+      "de": {
+        "name": "Einarmiges Kurzhantelrudern",
+        "description": "Ein abgestütztes, einarmiges Rudern, das Latissimus und mittleren Rücken aufbaut und Seitenunterschiede ausgleicht.",
+        "instructions": "Stütz dich mit geradem Rücken auf einer Bank ab. Zieh die Hantel Richtung Hüfte, indem du den Ellenbogen nach hinten führst, und senk sie in eine volle Dehnung ab.",
+        "steps": [
+          "Leg ein Knie und die Hand derselben Seite auf eine flache Bank.",
+          "Halte die Hantel in der freien Hand, der Arm hängt gerade nach unten.",
+          "Halte den Rücken gerade und parallel zum Boden.",
+          "Zieh die Hantel zur Hüfte, der Ellenbogen bleibt nah am Körper.",
+          "Senk sie langsam in die volle Dehnung und wechsle nach dem Satz die Seite."
+        ],
+        "tips": [
+          "Dreh den Oberkörper nicht mit, um das Gewicht hochzubringen.",
+          "Denk daran, mit dem Ellenbogen zu ziehen, nicht mit der Hand."
+        ]
+      },
+      "hr": {
+        "name": "Jednoručno veslanje bučicom",
+        "description": "Jednoručno veslanje uz oslonac koje razvija latisimuse i srednji dio leđa te pomaže ispraviti razlike između strana.",
+        "instructions": "Osloni se na klupu s ravnim leđima. Povuci bučicu prema kuku vodeći lakat unatrag, a zatim je spusti u puno istezanje.",
+        "steps": [
+          "Postavi jedno koljeno i ruku iste strane na ravnu klupu.",
+          "Drugom rukom drži bučicu, ruka visi ravno prema dolje.",
+          "Leđa drži ravnima i paralelnima s podom.",
+          "Povuci bučicu prema kuku, s laktom blizu tijela.",
+          "Polako je spusti u puno istezanje i nakon serije promijeni stranu."
+        ],
+        "tips": [
+          "Ne rotiraj trup da podigneš teret.",
+          "Zamisli da vučeš laktom, a ne šakom."
+        ]
+      }
+    }
+  },
+  {
+    "slug": "t-bar-row",
+    "primary_muscle": "back",
+    "secondary_muscles": ["biceps", "traps", "lower_back"],
+    "equipment": "barbell",
+    "difficulty": "intermediate",
+    "mechanics": "compound",
+    "tracking_type": "reps",
+    "translations": {
+      "en": {
+        "name": "T-Bar Row",
+        "description": "A bent-over row using a landmine or T-bar setup that builds thickness in the mid back.",
+        "instructions": "Hinge over the bar with a flat back and a close grip on the handle. Pull the weight toward your chest and lower it under control without moving your torso.",
+        "steps": [
+          "Load one end of a barbell anchored in a landmine and straddle the bar.",
+          "Attach a close-grip handle under the plates and grab it.",
+          "Hinge at the hips with soft knees until your torso is at about 45 degrees.",
+          "Pull the handle toward your chest, squeezing your shoulder blades together.",
+          "Lower the weight slowly until your arms are straight."
+        ],
+        "tips": [
+          "Keep your back neutral; don't round over the bar.",
+          "Avoid standing up taller with every rep to cheat the weight up."
+        ]
+      },
+      "de": {
+        "name": "T-Bar-Rudern",
+        "description": "Ein vorgebeugtes Rudern mit Landmine oder T-Bar, das den mittleren Rücken dicker macht.",
+        "instructions": "Beug dich mit geradem Rücken über die Stange und greif den Griff eng. Zieh das Gewicht zur Brust und senk es kontrolliert ab, ohne den Oberkörper zu bewegen.",
+        "steps": [
+          "Belad ein Ende einer Langhantel, die in einer Landmine steckt, und stell dich breitbeinig über die Stange.",
+          "Häng einen engen Griff unter die Scheiben und greif ihn.",
+          "Beug dich mit leicht gebeugten Knien aus der Hüfte vor, bis dein Oberkörper etwa 45 Grad hat.",
+          "Zieh den Griff zur Brust und drück die Schulterblätter zusammen.",
+          "Senk das Gewicht langsam ab, bis deine Arme gestreckt sind."
+        ],
+        "tips": [
+          "Halte den Rücken neutral und mach dich nicht rund über der Stange.",
+          "Richte dich nicht bei jeder Wiederholung weiter auf, um zu schummeln."
+        ]
+      },
+      "hr": {
+        "name": "T-bar veslanje",
+        "description": "Veslanje u pretklonu s landmine ili T-bar postavom koje daje debljinu srednjem dijelu leđa.",
+        "instructions": "Nagni se nad šipku s ravnim leđima i uskim hvatom na ručki. Povuci teret prema prsima i kontrolirano ga spusti bez pomicanja trupa.",
+        "steps": [
+          "Optereti jedan kraj šipke učvršćene u landmine i stani raskoračno iznad nje.",
+          "Postavi ručku za uski hvat ispod ploča i uhvati je.",
+          "Uz blago savijena koljena nagni se iz kukova dok trup nije na oko 45 stupnjeva.",
+          "Povuci ručku prema prsima i stisni lopatice.",
+          "Polako spusti teret dok ruke nisu ispružene."
+        ],
+        "tips": [
+          "Leđa drži neutralnima i ne grbi se nad šipkom.",
+          "Ne uspravljaj se sve više sa svakim ponavljanjem da si olakšaš dizanje."
+        ]
+      }
+    }
+  },
+  {
+    "slug": "straight-arm-pulldown",
+    "primary_muscle": "back",
+    "secondary_muscles": ["triceps"],
+    "equipment": "cable",
+    "difficulty": "beginner",
+    "mechanics": "isolation",
+    "tracking_type": "reps",
+    "translations": {
+      "en": {
+        "name": "Straight-Arm Pulldown",
+        "description": "A cable isolation exercise that trains the lats without much help from the biceps.",
+        "instructions": "Hold the bar at a high pulley with nearly straight arms. Sweep the bar down to your thighs using your lats, then let it rise slowly back to eye level.",
+        "steps": [
+          "Attach a straight bar or rope to a high pulley.",
+          "Grab it with an overhand grip and step back one or two steps.",
+          "Hinge slightly forward with your arms extended and elbows soft.",
+          "Pull the bar down in an arc toward your thighs, keeping your arms straight.",
+          "Let the bar return slowly to about eye level."
+        ],
+        "tips": [
+          "Don't bend your elbows to turn it into a pushdown.",
+          "Keep your torso still throughout the rep."
+        ]
+      },
+      "de": {
+        "name": "Überzüge am Kabel mit gestreckten Armen",
+        "description": "Eine Isolationsübung am Kabel, die den Latissimus trainiert, ohne dass der Bizeps viel mithilft.",
+        "instructions": "Halte die Stange an der oberen Rolle mit fast gestreckten Armen. Zieh die Stange mit dem Latissimus im Bogen zu den Oberschenkeln und lass sie langsam wieder auf Augenhöhe hoch.",
+        "steps": [
+          "Häng eine gerade Stange oder ein Seil an die obere Rolle.",
+          "Greif im Obergriff und geh ein oder zwei Schritte zurück.",
+          "Lehn dich leicht vor, die Arme gestreckt und die Ellenbogen locker.",
+          "Zieh die Stange mit gestreckten Armen im Bogen Richtung Oberschenkel.",
+          "Lass die Stange langsam bis etwa auf Augenhöhe zurück."
+        ],
+        "tips": [
+          "Beug die Ellenbogen nicht, sonst wird es Trizepsdrücken.",
+          "Halte den Oberkörper während der ganzen Wiederholung ruhig."
+        ]
+      },
+      "hr": {
+        "name": "Povlačenje sajle ispruženim rukama",
+        "description": "Izolacijska vježba na sajli koja trenira latisimuse bez velike pomoći bicepsa.",
+        "instructions": "Drži šipku na gornjoj sajli gotovo ispruženim rukama. Latisimusima povuci šipku u luku do bedara, a zatim je polako vrati do visine očiju.",
+        "steps": [
+          "Zakači ravnu šipku ili uže na gornju sajlu.",
+          "Uhvati je nathvatom i odmakni se korak ili dva unatrag.",
+          "Lagano se nagni naprijed s ispruženim rukama i opuštenim laktovima.",
+          "Povuci šipku u luku prema bedrima, a ruke drži ispruženima.",
+          "Polako vrati šipku otprilike do visine očiju."
+        ],
+        "tips": [
+          "Ne savijaj laktove da pokret ne postane potisak za triceps.",
+          "Trup drži mirnim tijekom cijelog ponavljanja."
+        ]
+      }
+    }
+  },
+  {
+    "slug": "dip",
+    "primary_muscle": "chest",
+    "secondary_muscles": ["triceps", "shoulders"],
+    "equipment": "bodyweight",
+    "difficulty": "intermediate",
+    "mechanics": "compound",
+    "tracking_type": "reps",
+    "translations": {
+      "en": {
+        "name": "Parallel Bar Dip",
+        "description": "A bodyweight pressing movement on parallel bars that builds the lower chest and triceps.",
+        "instructions": "Support yourself on the bars with straight arms and lean your torso slightly forward. Lower yourself until your shoulders are just below your elbows, then press back up.",
+        "steps": [
+          "Grip the parallel bars and lift yourself up with straight arms.",
+          "Lean your torso slightly forward and bend your knees.",
+          "Lower yourself slowly by bending your elbows.",
+          "Stop when your upper arms are about parallel to the floor or you feel a comfortable stretch.",
+          "Press back up until your arms are straight."
+        ],
+        "tips": [
+          "Don't drop too deep if you feel pain in the front of your shoulders.",
+          "Keep your shoulders down, away from your ears."
+        ]
+      },
+      "de": {
+        "name": "Dips am Barren",
+        "description": "Eine Druckübung mit dem eigenen Körpergewicht am Barren, die untere Brust und Trizeps aufbaut.",
+        "instructions": "Stütz dich mit gestreckten Armen auf dem Barren ab und lehn den Oberkörper leicht nach vorne. Senk dich ab, bis die Schultern knapp unter den Ellenbogen sind, und drück dich wieder hoch.",
+        "steps": [
+          "Greif die Barrenholme und stütz dich mit gestreckten Armen hoch.",
+          "Lehn den Oberkörper leicht nach vorne und beug die Knie.",
+          "Senk dich langsam ab, indem du die Ellenbogen beugst.",
+          "Stopp, wenn die Oberarme etwa parallel zum Boden sind oder du eine angenehme Dehnung spürst.",
+          "Drück dich wieder hoch, bis deine Arme gestreckt sind."
+        ],
+        "tips": [
+          "Geh nicht zu tief, wenn du vorne in der Schulter Schmerzen spürst.",
+          "Halte die Schultern unten, weg von den Ohren."
+        ]
+      },
+      "hr": {
+        "name": "Propadanja na razboju",
+        "description": "Potisna vježba vlastitom težinom na razboju koja razvija donji dio prsa i triceps.",
+        "instructions": "Osloni se na prečke ispruženim rukama i lagano nagni trup naprijed. Spusti se dok ramena nisu malo ispod laktova, a zatim se potisni gore.",
+        "steps": [
+          "Uhvati prečke razboja i podigni se na ispružene ruke.",
+          "Lagano nagni trup naprijed i savij koljena.",
+          "Polako se spuštaj savijanjem laktova.",
+          "Stani kad su nadlaktice otprilike paralelne s podom ili kad osjetiš ugodno istezanje.",
+          "Potisni se natrag gore dok ruke nisu ispružene."
+        ],
+        "tips": [
+          "Ne spuštaj se preduboko ako osjetiš bol u prednjem dijelu ramena.",
+          "Ramena drži spuštena, daleko od ušiju."
+        ]
+      }
+    }
+  },
+  {
+    "slug": "push-up",
+    "primary_muscle": "chest",
+    "secondary_muscles": ["triceps", "shoulders", "abs"],
+    "equipment": "bodyweight",
+    "difficulty": "beginner",
+    "mechanics": "compound",
+    "tracking_type": "reps",
+    "translations": {
+      "en": {
+        "name": "Push-Up",
+        "description": "A classic bodyweight press that trains the chest, triceps and shoulders while your core holds a plank.",
+        "instructions": "Hold a straight line from head to heels with your hands slightly wider than your shoulders. Lower your chest toward the floor and push back up without letting your hips sag.",
+        "steps": [
+          "Place your hands on the floor slightly wider than shoulder width.",
+          "Extend your legs back so your body forms a straight line.",
+          "Brace your core and squeeze your glutes.",
+          "Lower your chest toward the floor with your elbows at about 45 degrees.",
+          "Push the floor away to return to the start."
+        ],
+        "tips": [
+          "Don't let your hips sag or stick up.",
+          "Elevate your hands on a bench to make it easier."
+        ]
+      },
+      "de": {
+        "name": "Liegestütz",
+        "description": "Eine klassische Druckübung mit dem eigenen Körpergewicht, die Brust, Trizeps und Schultern trainiert, während dein Rumpf eine Plank hält.",
+        "instructions": "Halte eine gerade Linie vom Kopf bis zu den Fersen, die Hände etwas breiter als die Schultern. Senk die Brust Richtung Boden und drück dich wieder hoch, ohne die Hüfte durchhängen zu lassen.",
+        "steps": [
+          "Setz die Hände etwas breiter als schulterbreit auf den Boden.",
+          "Streck die Beine nach hinten, sodass dein Körper eine gerade Linie bildet.",
+          "Spann Rumpf und Gesäß an.",
+          "Senk die Brust Richtung Boden, die Ellenbogen etwa im 45-Grad-Winkel.",
+          "Drück dich vom Boden weg zurück in die Ausgangsposition."
+        ],
+        "tips": [
+          "Lass die Hüfte weder durchhängen noch nach oben schieben.",
+          "Stütz die Hände auf eine Bank, wenn du es leichter machen willst."
+        ]
+      },
+      "hr": {
+        "name": "Sklek",
+        "description": "Klasični potisak vlastitom težinom koji trenira prsa, triceps i ramena dok trup drži položaj planka.",
+        "instructions": "Drži tijelo u ravnoj liniji od glave do peta, s dlanovima malo šire od ramena. Spusti prsa prema podu i potisni se natrag bez propadanja kukova.",
+        "steps": [
+          "Postavi dlanove na pod malo šire od širine ramena.",
+          "Ispruži noge unatrag tako da tijelo bude u ravnoj liniji.",
+          "Zategni trup i stisni gluteuse.",
+          "Spusti prsa prema podu s laktovima pod otprilike 45 stupnjeva.",
+          "Odgurni pod od sebe i vrati se na početak."
+        ],
+        "tips": [
+          "Ne dopusti da kukovi propadnu ili se podignu.",
+          "Osloni ruke na klupu ako želiš olakšati vježbu."
+        ]
+      }
+    }
+  },
+  {
+    "slug": "pec-deck",
+    "primary_muscle": "chest",
+    "secondary_muscles": ["shoulders"],
+    "equipment": "machine",
+    "difficulty": "beginner",
+    "mechanics": "isolation",
+    "tracking_type": "reps",
+    "translations": {
+      "en": {
+        "name": "Pec Deck Fly",
+        "description": "A machine fly that isolates the chest along a fixed, stable path.",
+        "instructions": "Sit tall with your back against the pad and your elbows slightly bent. Bring the handles together in front of your chest and return slowly to a comfortable stretch.",
+        "steps": [
+          "Adjust the seat so the handles are at about chest height.",
+          "Sit with your back flat against the pad and grab the handles.",
+          "Keep a slight bend in your elbows.",
+          "Bring the handles together in front of your chest and squeeze.",
+          "Open your arms slowly until you feel a comfortable stretch."
+        ],
+        "tips": [
+          "Don't let the weight stack slam between reps.",
+          "Keep your shoulders back rather than rolling them forward."
+        ]
+      },
+      "de": {
+        "name": "Butterfly an der Maschine",
+        "description": "Fliegende an der Maschine, die die Brust auf einer festen, stabilen Bahn isoliert.",
+        "instructions": "Sitz aufrecht mit dem Rücken an der Lehne und leicht gebeugten Ellenbogen. Führe die Griffe vor der Brust zusammen und geh langsam zurück in eine angenehme Dehnung.",
+        "steps": [
+          "Stell den Sitz so ein, dass die Griffe etwa auf Brusthöhe sind.",
+          "Setz dich mit dem Rücken flach an die Lehne und greif die Griffe.",
+          "Halte die Ellenbogen leicht gebeugt.",
+          "Führe die Griffe vor der Brust zusammen und spann an.",
+          "Öffne die Arme langsam, bis du eine angenehme Dehnung spürst."
+        ],
+        "tips": [
+          "Lass die Gewichte zwischen den Wiederholungen nicht aufschlagen.",
+          "Halte die Schultern hinten, statt sie nach vorne zu rollen."
+        ]
+      },
+      "hr": {
+        "name": "Leptir na spravi",
+        "description": "Leptir na spravi koji izolira prsa po fiksnoj, stabilnoj putanji.",
+        "instructions": "Sjedi uspravno s leđima uz naslon i blago savijenim laktovima. Spoji ručke ispred prsa i polako se vrati u ugodno istezanje.",
+        "steps": [
+          "Namjesti sjedalo tako da su ručke otprilike u visini prsa.",
+          "Sjedni s leđima ravno uz naslon i uhvati ručke.",
+          "Laktove drži blago savijenima.",
+          "Spoji ručke ispred prsa i stisni.",
+          "Polako raširi ruke dok ne osjetiš ugodno istezanje."
+        ],
+        "tips": [
+          "Ne dopusti da utezi udaraju između ponavljanja.",
+          "Ramena drži povučena unatrag, ne zaokreći ih prema naprijed."
+        ]
+      }
+    }
+  },
+  {
+    "slug": "decline-bench-press",
+    "primary_muscle": "chest",
+    "secondary_muscles": ["triceps", "shoulders"],
+    "equipment": "barbell",
+    "difficulty": "intermediate",
+    "mechanics": "compound",
+    "tracking_type": "reps",
+    "translations": {
+      "en": {
+        "name": "Decline Barbell Bench Press",
+        "description": "A bench press on a declined bench that emphasizes the lower chest.",
+        "instructions": "Secure your legs under the pads and keep your shoulder blades pulled back. Lower the bar to your lower chest and press it back up in a controlled path.",
+        "steps": [
+          "Lie on a decline bench and hook your legs under the foot pads.",
+          "Grip the bar slightly wider than shoulder width.",
+          "Unrack the bar with a spotter's help and hold it over your chest.",
+          "Lower the bar slowly to your lower chest.",
+          "Press the bar back up until your arms are straight."
+        ],
+        "tips": [
+          "Always use a spotter, since getting out from under the bar is harder on a decline.",
+          "Keep your elbows from flaring straight out to the sides."
+        ]
+      },
+      "de": {
+        "name": "Negativ-Bankdrücken mit Langhantel",
+        "description": "Bankdrücken auf einer Negativbank, das vor allem die untere Brust betont.",
+        "instructions": "Klemm die Beine unter die Polster und halte die Schulterblätter zurückgezogen. Senk die Stange zur unteren Brust und drück sie auf einer kontrollierten Bahn wieder hoch.",
+        "steps": [
+          "Leg dich auf eine Negativbank und hak die Beine unter die Fußpolster.",
+          "Greif die Stange etwas breiter als schulterbreit.",
+          "Heb die Stange mit Hilfe eines Spotters aus und halte sie über der Brust.",
+          "Senk die Stange langsam zur unteren Brust.",
+          "Drück die Stange wieder hoch, bis deine Arme gestreckt sind."
+        ],
+        "tips": [
+          "Nutz immer einen Spotter, weil du auf der Negativbank schwerer unter der Stange rauskommst.",
+          "Lass die Ellenbogen nicht komplett zur Seite ausstellen."
+        ]
+      },
+      "hr": {
+        "name": "Bench press na negativnoj klupi",
+        "description": "Potisak na klupi s negativnim nagibom koji naglašava donji dio prsa.",
+        "instructions": "Učvrsti noge ispod jastučića i drži lopatice povučene. Spusti šipku na donji dio prsa i potisni je natrag gore kontroliranom putanjom.",
+        "steps": [
+          "Lezi na negativnu klupu i zakači noge ispod jastučića za stopala.",
+          "Uhvati šipku malo šire od širine ramena.",
+          "Uz pomoć pomagača skini šipku i drži je iznad prsa.",
+          "Polako spusti šipku na donji dio prsa.",
+          "Potisni šipku natrag gore dok ruke nisu ispružene."
+        ],
+        "tips": [
+          "Uvijek koristi pomagača jer je na negativnoj klupi teže izaći ispod šipke.",
+          "Ne širi laktove ravno u stranu."
+        ]
+      }
+    }
+  },
+  {
+    "slug": "close-grip-bench-press",
+    "primary_muscle": "triceps",
+    "secondary_muscles": ["chest", "shoulders"],
+    "equipment": "barbell",
+    "difficulty": "intermediate",
+    "mechanics": "compound",
+    "tracking_type": "reps",
+    "translations": {
+      "en": {
+        "name": "Close-Grip Bench Press",
+        "description": "A bench press with a narrower grip that shifts more of the work to the triceps.",
+        "instructions": "Grip the bar about shoulder-width apart and keep your elbows tucked. Lower the bar to your lower chest and press it up by straightening your arms.",
+        "steps": [
+          "Lie on a flat bench with your feet planted and shoulder blades pulled back.",
+          "Grip the bar about shoulder-width apart.",
+          "Unrack the bar and hold it over your chest with straight arms.",
+          "Lower the bar to your lower chest, keeping your elbows close to your body.",
+          "Press the bar back up until your arms are fully extended."
+        ],
+        "tips": [
+          "A grip that is too narrow can strain your wrists.",
+          "Use a spotter or safety arms for heavy sets."
+        ]
+      },
+      "de": {
+        "name": "Enges Bankdrücken",
+        "description": "Bankdrücken mit engerem Griff, das mehr Arbeit auf den Trizeps verlagert.",
+        "instructions": "Greif die Stange etwa schulterbreit und halte die Ellenbogen eng. Senk die Stange zur unteren Brust und drück sie hoch, indem du die Arme streckst.",
+        "steps": [
+          "Leg dich auf eine Flachbank, die Füße fest am Boden und die Schulterblätter zurückgezogen.",
+          "Greif die Stange etwa schulterbreit.",
+          "Heb die Stange aus und halte sie mit gestreckten Armen über der Brust.",
+          "Senk die Stange zur unteren Brust, die Ellenbogen bleiben nah am Körper.",
+          "Drück die Stange wieder hoch, bis deine Arme ganz gestreckt sind."
+        ],
+        "tips": [
+          "Ein zu enger Griff kann deine Handgelenke belasten.",
+          "Nutz bei schweren Sätzen einen Spotter oder Sicherheitsablagen."
+        ]
+      },
+      "hr": {
+        "name": "Bench press uskim hvatom",
+        "description": "Bench press s užim hvatom koji više rada prebacuje na triceps.",
+        "instructions": "Uhvati šipku otprilike u širini ramena i drži laktove uz tijelo. Spusti šipku na donji dio prsa i potisni je gore ispružanjem ruku.",
+        "steps": [
+          "Lezi na ravnu klupu sa stopalima na podu i povučenim lopaticama.",
+          "Uhvati šipku otprilike u širini ramena.",
+          "Skini šipku i drži je ispruženim rukama iznad prsa.",
+          "Spusti šipku na donji dio prsa, s laktovima blizu tijela.",
+          "Potisni šipku natrag gore dok ruke nisu potpuno ispružene."
+        ],
+        "tips": [
+          "Preuzak hvat može opteretiti zapešća.",
+          "Kod težih serija koristi pomagača ili sigurnosne graničnike."
+        ]
+      }
+    }
+  },
+  {
+    "slug": "skull-crusher",
+    "primary_muscle": "triceps",
+    "secondary_muscles": [],
+    "equipment": "ez_bar",
+    "difficulty": "intermediate",
+    "mechanics": "isolation",
+    "tracking_type": "reps",
+    "translations": {
+      "en": {
+        "name": "EZ-Bar Skull Crusher",
+        "description": "A lying triceps extension with an EZ bar that builds mass in the triceps, especially the long head.",
+        "instructions": "Lie on a bench holding the bar over your shoulders. Bend only at the elbows to lower the bar toward your forehead, then extend your arms back up.",
+        "steps": [
+          "Lie on a flat bench holding an EZ bar with a narrow overhand grip.",
+          "Press the bar up so it is above your shoulders with straight arms.",
+          "Keep your upper arms still and bend your elbows to lower the bar toward your forehead.",
+          "Stop just before the bar reaches your head.",
+          "Extend your elbows to press the bar back to the start."
+        ],
+        "tips": [
+          "Don't let your elbows flare out wide.",
+          "Start light and control every rep near your head."
+        ]
+      },
+      "de": {
+        "name": "French Press mit SZ-Stange",
+        "description": "Eine liegende Trizepsstreckung mit der SZ-Stange, die Masse im Trizeps aufbaut, besonders im langen Kopf.",
+        "instructions": "Leg dich auf eine Bank und halte die Stange über den Schultern. Beug nur die Ellenbogen, um die Stange Richtung Stirn zu senken, und streck die Arme wieder.",
+        "steps": [
+          "Leg dich auf eine Flachbank und halte eine SZ-Stange im engen Obergriff.",
+          "Drück die Stange hoch, bis sie mit gestreckten Armen über den Schultern ist.",
+          "Halte die Oberarme ruhig und beug die Ellenbogen, um die Stange Richtung Stirn zu senken.",
+          "Stopp kurz bevor die Stange deinen Kopf erreicht.",
+          "Streck die Ellenbogen und drück die Stange zurück in die Ausgangsposition."
+        ],
+        "tips": [
+          "Lass die Ellenbogen nicht weit nach außen gehen.",
+          "Fang leicht an und kontrollier jede Wiederholung in Kopfnähe."
+        ]
+      },
+      "hr": {
+        "name": "Francuski potisak EZ šipkom",
+        "description": "Ležeća ekstenzija za triceps s EZ šipkom koja razvija masu tricepsa, posebno duge glave.",
+        "instructions": "Lezi na klupu i drži šipku iznad ramena. Savijaj samo laktove da spustiš šipku prema čelu, a zatim ispruži ruke natrag gore.",
+        "steps": [
+          "Lezi na ravnu klupu i drži EZ šipku uskim nathvatom.",
+          "Potisni šipku gore tako da je iznad ramena s ispruženim rukama.",
+          "Nadlaktice drži mirnima i savij laktove da spustiš šipku prema čelu.",
+          "Stani malo prije nego šipka dođe do glave.",
+          "Ispruži laktove i potisni šipku natrag na početak."
+        ],
+        "tips": [
+          "Ne dopusti da se laktovi jako šire prema van.",
+          "Počni s manjim teretom i kontroliraj svako ponavljanje blizu glave."
+        ]
+      }
+    }
+  },
+  {
+    "slug": "overhead-triceps-extension",
+    "primary_muscle": "triceps",
+    "secondary_muscles": [],
+    "equipment": "dumbbell",
+    "difficulty": "beginner",
+    "mechanics": "isolation",
+    "tracking_type": "reps",
+    "translations": {
+      "en": {
+        "name": "Overhead Dumbbell Triceps Extension",
+        "description": "An overhead extension that stretches and strengthens the long head of the triceps.",
+        "instructions": "Hold one dumbbell overhead with both hands and your elbows pointing forward. Lower it behind your head by bending your elbows, then straighten your arms again.",
+        "steps": [
+          "Sit or stand tall holding one dumbbell with both hands under the top plate.",
+          "Press the dumbbell overhead until your arms are straight.",
+          "Keep your upper arms close to your head and your core braced.",
+          "Lower the dumbbell behind your head by bending your elbows.",
+          "Extend your arms to lift the dumbbell back overhead."
+        ],
+        "tips": [
+          "Don't arch your lower back as you press up.",
+          "Keep your elbows from flaring out to the sides."
+        ]
+      },
+      "de": {
+        "name": "Trizepsstrecken über Kopf mit Kurzhantel",
+        "description": "Eine Streckung über Kopf, die den langen Kopf des Trizeps dehnt und kräftigt.",
+        "instructions": "Halte eine Hantel mit beiden Händen über Kopf, die Ellenbogen zeigen nach vorne. Senk sie hinter den Kopf, indem du die Ellenbogen beugst, und streck die Arme wieder.",
+        "steps": [
+          "Sitz oder steh aufrecht und halte eine Hantel mit beiden Händen unter der oberen Scheibe.",
+          "Drück die Hantel über Kopf, bis deine Arme gestreckt sind.",
+          "Halte die Oberarme nah am Kopf und spann den Rumpf an.",
+          "Senk die Hantel hinter den Kopf, indem du die Ellenbogen beugst.",
+          "Streck die Arme und bring die Hantel wieder über Kopf."
+        ],
+        "tips": [
+          "Mach beim Hochdrücken kein Hohlkreuz.",
+          "Lass die Ellenbogen nicht zur Seite ausweichen."
+        ]
+      },
+      "hr": {
+        "name": "Ekstenzija za triceps iznad glave bučicom",
+        "description": "Ekstenzija iznad glave koja isteže i jača dugu glavu tricepsa.",
+        "instructions": "Drži jednu bučicu objema rukama iznad glave s laktovima usmjerenima prema naprijed. Spusti je iza glave savijanjem laktova, a zatim ponovno ispruži ruke.",
+        "steps": [
+          "Sjedni ili stani uspravno i drži jednu bučicu objema rukama ispod gornjeg diska.",
+          "Podigni bučicu iznad glave dok ruke nisu ispružene.",
+          "Nadlaktice drži blizu glave, a trup zategnut.",
+          "Spusti bučicu iza glave savijanjem laktova.",
+          "Ispruži ruke i vrati bučicu iznad glave."
+        ],
+        "tips": [
+          "Ne zabacuj donji dio leđa dok potiskuješ.",
+          "Ne dopusti da se laktovi šire u stranu."
+        ]
+      }
+    }
+  },
+  {
+    "slug": "hammer-curl",
+    "primary_muscle": "biceps",
+    "secondary_muscles": ["forearms"],
+    "equipment": "dumbbell",
+    "difficulty": "beginner",
+    "mechanics": "isolation",
+    "tracking_type": "reps",
+    "translations": {
+      "en": {
+        "name": "Dumbbell Hammer Curl",
+        "description": "A neutral-grip curl that trains the biceps together with the brachialis and forearms.",
+        "instructions": "Hold the dumbbells with your palms facing each other and your elbows at your sides. Curl them up without rotating your wrists and lower them under control.",
+        "steps": [
+          "Stand tall with a dumbbell in each hand, palms facing your thighs.",
+          "Keep your elbows pinned close to your torso.",
+          "Curl the dumbbells up toward your shoulders, keeping the neutral grip.",
+          "Pause briefly at the top.",
+          "Lower the dumbbells slowly until your arms are straight."
+        ],
+        "tips": [
+          "Don't swing your body to lift the weight.",
+          "Keep your wrists straight and firm."
+        ]
+      },
+      "de": {
+        "name": "Hammercurls mit Kurzhanteln",
+        "description": "Curls im neutralen Griff, die den Bizeps zusammen mit dem Oberarmmuskel und den Unterarmen trainieren.",
+        "instructions": "Halte die Hanteln mit zueinander zeigenden Handflächen und die Ellenbogen seitlich am Körper. Curl sie hoch, ohne die Handgelenke zu drehen, und senk sie kontrolliert ab.",
+        "steps": [
+          "Steh aufrecht mit je einer Hantel in der Hand, die Handflächen zeigen zu den Oberschenkeln.",
+          "Halte die Ellenbogen eng am Oberkörper.",
+          "Curl die Hanteln im neutralen Griff Richtung Schultern.",
+          "Halte oben kurz inne.",
+          "Senk die Hanteln langsam, bis deine Arme gestreckt sind."
+        ],
+        "tips": [
+          "Hol keinen Schwung mit dem Körper.",
+          "Halte die Handgelenke gerade und fest."
+        ]
+      },
+      "hr": {
+        "name": "Čekić pregib bučicama",
+        "description": "Pregib neutralnim hvatom koji trenira biceps zajedno s brahijalisom i podlakticama.",
+        "instructions": "Drži bučice s dlanovima okrenutima jedan prema drugome i laktovima uz bokove. Podigni ih bez okretanja zapešća i spusti pod kontrolom.",
+        "steps": [
+          "Stani uspravno s bučicom u svakoj ruci, dlanovi okrenuti prema bedrima.",
+          "Laktove drži čvrsto uz trup.",
+          "Podigni bučice prema ramenima zadržavajući neutralan hvat.",
+          "Kratko zastani na vrhu.",
+          "Polako spusti bučice dok ruke nisu ispružene."
+        ],
+        "tips": [
+          "Ne njiši tijelom da podigneš teret.",
+          "Zapešća drži ravnima i čvrstima."
+        ]
+      }
+    }
+  },
+  {
+    "slug": "preacher-curl",
+    "primary_muscle": "biceps",
+    "secondary_muscles": ["forearms"],
+    "equipment": "ez_bar",
+    "difficulty": "beginner",
+    "mechanics": "isolation",
+    "tracking_type": "reps",
+    "translations": {
+      "en": {
+        "name": "EZ-Bar Preacher Curl",
+        "description": "A curl performed with your upper arms on a preacher pad, which removes momentum and isolates the biceps.",
+        "instructions": "Rest your upper arms flat on the pad and hold the EZ bar with an underhand grip. Curl the bar up and lower it slowly until your arms are almost straight.",
+        "steps": [
+          "Adjust the seat so your armpits sit snugly over the top of the pad.",
+          "Grab the EZ bar on the angled grips with your palms facing up.",
+          "Rest the backs of your upper arms flat on the pad.",
+          "Curl the bar up toward your shoulders and squeeze your biceps.",
+          "Lower the bar slowly until your arms are nearly straight."
+        ],
+        "tips": [
+          "Don't drop the bar fast at the bottom; this is where the biceps is most vulnerable.",
+          "Keep your upper arms on the pad throughout."
+        ]
+      },
+      "de": {
+        "name": "Scottcurls mit SZ-Stange",
+        "description": "Curls mit den Oberarmen auf der Scottbank, die Schwung ausschalten und den Bizeps isolieren.",
+        "instructions": "Leg die Oberarme flach aufs Polster und halte die SZ-Stange im Untergriff. Curl die Stange hoch und senk sie langsam, bis deine Arme fast gestreckt sind.",
+        "steps": [
+          "Stell den Sitz so ein, dass deine Achseln eng über der Oberkante des Polsters sind.",
+          "Greif die SZ-Stange an den schrägen Griffen, die Handflächen zeigen nach oben.",
+          "Leg die Rückseite der Oberarme flach aufs Polster.",
+          "Curl die Stange Richtung Schultern und spann den Bizeps an.",
+          "Senk die Stange langsam, bis deine Arme fast gestreckt sind."
+        ],
+        "tips": [
+          "Lass die Stange unten nicht schnell fallen, denn dort ist der Bizeps am empfindlichsten.",
+          "Lass die Oberarme die ganze Zeit auf dem Polster."
+        ]
+      },
+      "hr": {
+        "name": "Pregib na Scott klupi EZ šipkom",
+        "description": "Pregib s nadlakticama na Scott klupi koji uklanja zamah i izolira biceps.",
+        "instructions": "Nadlaktice osloni ravno na jastuk i drži EZ šipku pothvatom. Podigni šipku i polako je spusti dok ruke nisu gotovo ispružene.",
+        "steps": [
+          "Namjesti sjedalo tako da ti pazusi budu čvrsto preko gornjeg ruba jastuka.",
+          "Uhvati EZ šipku na zakrivljenim dijelovima s dlanovima prema gore.",
+          "Stražnju stranu nadlaktica osloni ravno na jastuk.",
+          "Podigni šipku prema ramenima i stisni biceps.",
+          "Polako spusti šipku dok ruke nisu gotovo ispružene."
+        ],
+        "tips": [
+          "Ne spuštaj šipku naglo na dnu jer je tamo biceps najosjetljiviji.",
+          "Nadlaktice drži na jastuku cijelo vrijeme."
+        ]
+      }
+    }
+  },
+  {
+    "slug": "barbell-curl",
+    "primary_muscle": "biceps",
+    "secondary_muscles": ["forearms"],
+    "equipment": "barbell",
+    "difficulty": "beginner",
+    "mechanics": "isolation",
+    "tracking_type": "reps",
+    "translations": {
+      "en": {
+        "name": "Barbell Curl",
+        "description": "A standing curl with a straight bar that lets you load both biceps heavily at the same time.",
+        "instructions": "Hold the bar with an underhand, shoulder-width grip and your elbows at your sides. Curl the bar to shoulder level without swinging and lower it slowly.",
+        "steps": [
+          "Stand tall holding a barbell with an underhand grip about shoulder-width apart.",
+          "Let the bar hang at arm's length against your thighs.",
+          "Keep your elbows close to your sides and brace your core.",
+          "Curl the bar up toward your shoulders.",
+          "Lower the bar slowly until your arms are straight."
+        ],
+        "tips": [
+          "Don't lean back or use your hips to swing the bar up.",
+          "If the straight bar bothers your wrists, switch to an EZ bar."
+        ]
+      },
+      "de": {
+        "name": "Langhantelcurls",
+        "description": "Stehende Curls mit gerader Stange, mit denen du beide Bizepse gleichzeitig schwer belasten kannst.",
+        "instructions": "Halte die Stange im schulterbreiten Untergriff, die Ellenbogen seitlich am Körper. Curl die Stange ohne Schwung bis auf Schulterhöhe und senk sie langsam ab.",
+        "steps": [
+          "Steh aufrecht und halte eine Langhantel im Untergriff etwa schulterbreit.",
+          "Lass die Stange mit gestreckten Armen vor den Oberschenkeln hängen.",
+          "Halte die Ellenbogen nah am Körper und spann den Rumpf an.",
+          "Curl die Stange Richtung Schultern.",
+          "Senk die Stange langsam, bis deine Arme gestreckt sind."
+        ],
+        "tips": [
+          "Lehn dich nicht zurück und hol keinen Schwung aus der Hüfte.",
+          "Wenn die gerade Stange deine Handgelenke stört, nimm eine SZ-Stange."
+        ]
+      },
+      "hr": {
+        "name": "Pregib sa šipkom",
+        "description": "Stojeći pregib s ravnom šipkom kojim možeš jako opteretiti oba bicepsa istovremeno.",
+        "instructions": "Drži šipku pothvatom u širini ramena, s laktovima uz bokove. Podigni šipku do visine ramena bez zamaha i polako je spusti.",
+        "steps": [
+          "Stani uspravno i drži šipku pothvatom otprilike u širini ramena.",
+          "Pusti da šipka visi ispruženim rukama uz bedra.",
+          "Laktove drži uz bokove i zategni trup.",
+          "Podigni šipku prema ramenima.",
+          "Polako spusti šipku dok ruke nisu ispružene."
+        ],
+        "tips": [
+          "Ne zabacuj se unatrag i ne koristi kukove za zamah.",
+          "Ako ti ravna šipka smeta zapešćima, prebaci se na EZ šipku."
+        ]
+      }
+    }
+  },
+  {
+    "slug": "incline-dumbbell-curl",
+    "primary_muscle": "biceps",
+    "secondary_muscles": [],
+    "equipment": "dumbbell",
+    "difficulty": "intermediate",
+    "mechanics": "isolation",
+    "tracking_type": "reps",
+    "translations": {
+      "en": {
+        "name": "Incline Dumbbell Curl",
+        "description": "A curl performed on an incline bench that places the biceps in a long, stretched position.",
+        "instructions": "Lie back on an incline bench with your arms hanging straight down. Curl the dumbbells up while keeping your upper arms still, then lower them into a full stretch.",
+        "steps": [
+          "Set a bench to about 45-60 degrees and sit back with a dumbbell in each hand.",
+          "Let your arms hang straight down with your palms facing forward.",
+          "Keep your shoulders back against the pad.",
+          "Curl the dumbbells up without moving your upper arms forward.",
+          "Lower them slowly until your arms are fully straight."
+        ],
+        "tips": [
+          "Use lighter weights than on standing curls.",
+          "Don't let your shoulders roll forward off the pad."
+        ]
+      },
+      "de": {
+        "name": "Kurzhantelcurls auf der Schrägbank",
+        "description": "Curls auf der Schrägbank, bei denen der Bizeps in einer langen, gedehnten Position arbeitet.",
+        "instructions": "Leg dich auf eine Schrägbank und lass die Arme gerade nach unten hängen. Curl die Hanteln hoch, ohne die Oberarme zu bewegen, und senk sie in eine volle Dehnung ab.",
+        "steps": [
+          "Stell eine Bank auf etwa 45 bis 60 Grad und lehn dich mit je einer Hantel in der Hand zurück.",
+          "Lass die Arme gerade nach unten hängen, die Handflächen zeigen nach vorne.",
+          "Halte die Schultern hinten an der Lehne.",
+          "Curl die Hanteln hoch, ohne die Oberarme nach vorne zu bewegen.",
+          "Senk sie langsam, bis deine Arme ganz gestreckt sind."
+        ],
+        "tips": [
+          "Nimm leichtere Gewichte als bei stehenden Curls.",
+          "Lass die Schultern nicht nach vorne von der Lehne rollen."
+        ]
+      },
+      "hr": {
+        "name": "Pregib bučicama na kosoj klupi",
+        "description": "Pregib na kosoj klupi koji stavlja biceps u dug, istegnut položaj.",
+        "instructions": "Nasloni se na kosu klupu s rukama koje vise ravno prema dolje. Podigni bučice bez pomicanja nadlaktica, a zatim ih spusti u puno istezanje.",
+        "steps": [
+          "Namjesti klupu na otprilike 45 do 60 stupnjeva i nasloni se s bučicom u svakoj ruci.",
+          "Pusti da ruke vise ravno prema dolje s dlanovima prema naprijed.",
+          "Ramena drži uz naslon.",
+          "Podigni bučice bez pomicanja nadlaktica prema naprijed.",
+          "Polako ih spusti dok ruke nisu potpuno ispružene."
+        ],
+        "tips": [
+          "Koristi lakše bučice nego kod stojećih pregiba.",
+          "Ne dopusti da se ramena odvoje od naslona prema naprijed."
+        ]
+      }
+    }
+  },
+  {
+    "slug": "rear-delt-fly",
+    "primary_muscle": "shoulders",
+    "secondary_muscles": ["back", "traps"],
+    "equipment": "dumbbell",
+    "difficulty": "beginner",
+    "mechanics": "isolation",
+    "tracking_type": "reps",
+    "translations": {
+      "en": {
+        "name": "Bent-Over Dumbbell Rear Delt Fly",
+        "description": "An isolation exercise for the rear delts that improves shoulder balance and posture.",
+        "instructions": "Hinge forward with a flat back and let the dumbbells hang below your chest. Raise them out to the sides with slightly bent elbows, then lower slowly.",
+        "steps": [
+          "Hold a light dumbbell in each hand and hinge forward until your torso is nearly parallel to the floor.",
+          "Let the dumbbells hang below your chest with your palms facing each other.",
+          "Keep a slight bend in your elbows and your back flat.",
+          "Raise the dumbbells out to the sides until your arms are level with your torso.",
+          "Lower them slowly back to the start."
+        ],
+        "tips": [
+          "Don't squeeze your shoulder blades hard; let the rear delts do the work.",
+          "Avoid jerking your torso up to swing the weights."
+        ]
+      },
+      "de": {
+        "name": "Vorgebeugtes Reverse Fly mit Kurzhanteln",
+        "description": "Eine Isolationsübung für die hinteren Schultern, die für ausgeglichene Schultern und eine bessere Haltung sorgt.",
+        "instructions": "Beug dich mit geradem Rücken vor und lass die Hanteln unter der Brust hängen. Heb sie mit leicht gebeugten Ellenbogen seitlich an und senk sie langsam ab.",
+        "steps": [
+          "Halte je eine leichte Hantel und beug dich vor, bis dein Oberkörper fast parallel zum Boden ist.",
+          "Lass die Hanteln unter der Brust hängen, die Handflächen zeigen zueinander.",
+          "Halte die Ellenbogen leicht gebeugt und den Rücken gerade.",
+          "Heb die Hanteln seitlich an, bis die Arme auf Höhe des Oberkörpers sind.",
+          "Senk sie langsam zurück in die Ausgangsposition."
+        ],
+        "tips": [
+          "Zieh die Schulterblätter nicht stark zusammen, lass die hinteren Schultern arbeiten.",
+          "Reiß den Oberkörper nicht hoch, um Schwung zu holen."
+        ]
+      },
+      "hr": {
+        "name": "Razvlačenje bučicama u pretklonu za stražnja ramena",
+        "description": "Izolacijska vježba za stražnja ramena koja poboljšava ravnotežu ramena i držanje.",
+        "instructions": "Nagni se naprijed s ravnim leđima i pusti da bučice vise ispod prsa. Podigni ih u stranu uz blago savijene laktove, a zatim ih polako spusti.",
+        "steps": [
+          "Drži laganu bučicu u svakoj ruci i nagni se dok trup nije gotovo paralelan s podom.",
+          "Pusti da bučice vise ispod prsa s dlanovima okrenutima jedan prema drugome.",
+          "Laktove drži blago savijenima, a leđa ravnima.",
+          "Podigni bučice u stranu dok ruke ne budu u ravnini s trupom.",
+          "Polako ih spusti natrag na početak."
+        ],
+        "tips": [
+          "Ne stišći jako lopatice, neka posao odrade stražnja ramena.",
+          "Ne trzaj trupom prema gore da zamahneš bučicama."
+        ]
+      }
+    }
+  },
+  {
+    "slug": "arnold-press",
+    "primary_muscle": "shoulders",
+    "secondary_muscles": ["triceps"],
+    "equipment": "dumbbell",
+    "difficulty": "intermediate",
+    "mechanics": "compound",
+    "tracking_type": "reps",
+    "translations": {
+      "en": {
+        "name": "Arnold Press",
+        "description": "A dumbbell shoulder press with a rotation that works the front and side delts through a long range of motion.",
+        "instructions": "Start with the dumbbells in front of your shoulders, palms facing you. Rotate your palms outward as you press overhead, then reverse the motion on the way down.",
+        "steps": [
+          "Sit tall on an upright bench holding the dumbbells at shoulder height, palms facing you.",
+          "Brace your core and keep your back against the pad.",
+          "Press the dumbbells up while rotating your palms to face forward.",
+          "Finish with your arms almost straight overhead.",
+          "Lower the dumbbells while rotating your palms back to face you."
+        ],
+        "tips": [
+          "Keep the rotation smooth and controlled.",
+          "Use lighter weights than on a regular shoulder press."
+        ]
+      },
+      "de": {
+        "name": "Arnold Press",
+        "description": "Ein Kurzhantel-Schulterdrücken mit Drehung, das vordere und seitliche Schultern über einen langen Bewegungsweg trainiert.",
+        "instructions": "Starte mit den Hanteln vor den Schultern, die Handflächen zeigen zu dir. Dreh die Handflächen beim Hochdrücken nach außen und kehr die Bewegung beim Absenken um.",
+        "steps": [
+          "Setz dich aufrecht auf eine Bank und halte die Hanteln auf Schulterhöhe, die Handflächen zeigen zu dir.",
+          "Spann den Rumpf an und halte den Rücken an der Lehne.",
+          "Drück die Hanteln hoch und dreh dabei die Handflächen nach vorne.",
+          "Beende die Bewegung mit fast gestreckten Armen über Kopf.",
+          "Senk die Hanteln und dreh die Handflächen wieder zu dir."
+        ],
+        "tips": [
+          "Mach die Drehung flüssig und kontrolliert.",
+          "Nimm leichtere Gewichte als beim normalen Schulterdrücken."
+        ]
+      },
+      "hr": {
+        "name": "Arnold potisak",
+        "description": "Potisak bučicama za ramena s rotacijom koji kroz dug opseg pokreta trenira prednja i bočna ramena.",
+        "instructions": "Kreni s bučicama ispred ramena i dlanovima okrenutima prema sebi. Dok potiskuješ iznad glave, okreni dlanove prema van, a pri spuštanju napravi obrnuti pokret.",
+        "steps": [
+          "Sjedni uspravno na klupu i drži bučice u visini ramena s dlanovima prema sebi.",
+          "Zategni trup i leđa drži uz naslon.",
+          "Potisni bučice gore i pritom okreni dlanove prema naprijed.",
+          "Završi s gotovo ispruženim rukama iznad glave.",
+          "Spusti bučice i okreni dlanove natrag prema sebi."
+        ],
+        "tips": [
+          "Rotaciju radi glatko i kontrolirano.",
+          "Koristi lakše bučice nego kod običnog potiska za ramena."
+        ]
+      }
+    }
+  },
+  {
+    "slug": "upright-row",
+    "primary_muscle": "shoulders",
+    "secondary_muscles": ["traps", "biceps"],
+    "equipment": "barbell",
+    "difficulty": "intermediate",
+    "mechanics": "compound",
+    "tracking_type": "reps",
+    "translations": {
+      "en": {
+        "name": "Barbell Upright Row",
+        "description": "A vertical pull that trains the side delts and upper traps.",
+        "instructions": "Hold the bar with a grip a little wider than shoulder width. Pull it up along your body by leading with your elbows, stopping around lower chest height.",
+        "steps": [
+          "Stand tall holding a barbell with an overhand grip slightly wider than shoulder width.",
+          "Let the bar hang in front of your thighs with straight arms.",
+          "Pull the bar up close to your body, leading with your elbows.",
+          "Stop when your elbows reach about shoulder height.",
+          "Lower the bar slowly back to the start."
+        ],
+        "tips": [
+          "Avoid a very narrow grip, which can irritate the shoulders.",
+          "Don't pull higher than feels comfortable for your shoulders."
+        ]
+      },
+      "de": {
+        "name": "Aufrechtes Rudern mit Langhantel",
+        "description": "Ein vertikaler Zug, der die seitlichen Schultern und den oberen Trapezmuskel trainiert.",
+        "instructions": "Greif die Stange etwas breiter als schulterbreit. Zieh sie am Körper entlang hoch, führe dabei mit den Ellenbogen und stopp etwa auf Höhe der unteren Brust.",
+        "steps": [
+          "Steh aufrecht und halte eine Langhantel im Obergriff etwas breiter als schulterbreit.",
+          "Lass die Stange mit gestreckten Armen vor den Oberschenkeln hängen.",
+          "Zieh die Stange nah am Körper hoch und führe mit den Ellenbogen.",
+          "Stopp, wenn deine Ellenbogen etwa auf Schulterhöhe sind.",
+          "Senk die Stange langsam zurück in die Ausgangsposition."
+        ],
+        "tips": [
+          "Vermeide einen sehr engen Griff, der die Schultern reizen kann.",
+          "Zieh nicht höher, als es sich für deine Schultern gut anfühlt."
+        ]
+      },
+      "hr": {
+        "name": "Veslanje u stojećem položaju sa šipkom",
+        "description": "Vertikalno povlačenje koje trenira bočna ramena i gornji dio trapeza.",
+        "instructions": "Uhvati šipku malo šire od širine ramena. Povuci je gore uz tijelo vodeći laktovima i stani otprilike u visini donjeg dijela prsa.",
+        "steps": [
+          "Stani uspravno i drži šipku nathvatom malo šire od širine ramena.",
+          "Pusti da šipka visi ispruženim rukama ispred bedara.",
+          "Povuci šipku gore blizu tijela vodeći laktovima.",
+          "Stani kad laktovi dođu otprilike do visine ramena.",
+          "Polako spusti šipku natrag na početak."
+        ],
+        "tips": [
+          "Izbjegavaj vrlo uski hvat jer može iritirati ramena.",
+          "Ne povlači više nego što je ugodno za tvoja ramena."
+        ]
+      }
+    }
+  },
+  {
+    "slug": "barbell-shrug",
+    "primary_muscle": "traps",
+    "secondary_muscles": ["forearms"],
+    "equipment": "barbell",
+    "difficulty": "beginner",
+    "mechanics": "isolation",
+    "tracking_type": "reps",
+    "translations": {
+      "en": {
+        "name": "Barbell Shrug",
+        "description": "A simple elevation movement that builds the upper traps.",
+        "instructions": "Hold the bar at arm's length in front of your thighs. Shrug your shoulders straight up toward your ears, pause, and lower them slowly.",
+        "steps": [
+          "Stand tall holding a barbell with an overhand grip just outside your thighs.",
+          "Let your arms hang straight and brace your core.",
+          "Lift your shoulders straight up toward your ears.",
+          "Hold the top position for a moment.",
+          "Lower your shoulders slowly to a full stretch."
+        ],
+        "tips": [
+          "Don't roll your shoulders in circles.",
+          "Keep your arms straight; don't turn it into a curl or row."
+        ]
+      },
+      "de": {
+        "name": "Shrugs mit Langhantel",
+        "description": "Eine einfache Hebebewegung der Schultern, die den oberen Trapezmuskel aufbaut.",
+        "instructions": "Halte die Stange mit gestreckten Armen vor den Oberschenkeln. Zieh die Schultern gerade nach oben Richtung Ohren, halte kurz und senk sie langsam ab.",
+        "steps": [
+          "Steh aufrecht und halte eine Langhantel im Obergriff knapp außerhalb der Oberschenkel.",
+          "Lass die Arme gestreckt hängen und spann den Rumpf an.",
+          "Zieh die Schultern gerade nach oben Richtung Ohren.",
+          "Halte die obere Position einen Moment.",
+          "Senk die Schultern langsam in die volle Dehnung."
+        ],
+        "tips": [
+          "Kreis nicht mit den Schultern.",
+          "Lass die Arme gestreckt und mach kein Curlen oder Rudern daraus."
+        ]
+      },
+      "hr": {
+        "name": "Slijeganje ramenima sa šipkom",
+        "description": "Jednostavan pokret podizanja ramena koji razvija gornji dio trapeza.",
+        "instructions": "Drži šipku ispruženim rukama ispred bedara. Podigni ramena ravno prema ušima, zastani i polako ih spusti.",
+        "steps": [
+          "Stani uspravno i drži šipku nathvatom odmah izvan bedara.",
+          "Pusti da ruke vise ispružene i zategni trup.",
+          "Podigni ramena ravno prema ušima.",
+          "Zadrži gornji položaj na trenutak.",
+          "Polako spusti ramena u puno istezanje."
+        ],
+        "tips": [
+          "Ne kruži ramenima.",
+          "Ruke drži ispružene, nemoj pretvoriti pokret u pregib ili veslanje."
+        ]
+      }
+    }
+  },
+  {
+    "slug": "front-raise",
+    "primary_muscle": "shoulders",
+    "secondary_muscles": ["chest"],
+    "equipment": "dumbbell",
+    "difficulty": "beginner",
+    "mechanics": "isolation",
+    "tracking_type": "reps",
+    "translations": {
+      "en": {
+        "name": "Dumbbell Front Raise",
+        "description": "An isolation exercise that targets the front delts.",
+        "instructions": "Hold the dumbbells in front of your thighs with a slight bend in your elbows. Raise them forward to shoulder height and lower them slowly without swinging.",
+        "steps": [
+          "Stand tall with a dumbbell in each hand resting in front of your thighs.",
+          "Keep a slight bend in your elbows and brace your core.",
+          "Raise the dumbbells forward until your arms reach shoulder height.",
+          "Pause briefly at the top.",
+          "Lower the dumbbells slowly back to your thighs."
+        ],
+        "tips": [
+          "Don't lean back to swing the weights up.",
+          "There's no need to lift above shoulder height."
+        ]
+      },
+      "de": {
+        "name": "Frontheben mit Kurzhanteln",
+        "description": "Eine Isolationsübung, die gezielt die vorderen Schultern trainiert.",
+        "instructions": "Halte die Hanteln vor den Oberschenkeln mit leicht gebeugten Ellenbogen. Heb sie nach vorne bis auf Schulterhöhe und senk sie langsam ohne Schwung ab.",
+        "steps": [
+          "Steh aufrecht mit je einer Hantel vor den Oberschenkeln.",
+          "Halte die Ellenbogen leicht gebeugt und spann den Rumpf an.",
+          "Heb die Hanteln nach vorne, bis deine Arme auf Schulterhöhe sind.",
+          "Halte oben kurz inne.",
+          "Senk die Hanteln langsam zurück vor die Oberschenkel."
+        ],
+        "tips": [
+          "Lehn dich nicht zurück, um die Gewichte hochzuschwingen.",
+          "Du musst nicht über Schulterhöhe heben."
+        ]
+      },
+      "hr": {
+        "name": "Prednje podizanje bučica",
+        "description": "Izolacijska vježba koja cilja prednja ramena.",
+        "instructions": "Drži bučice ispred bedara s blago savijenim laktovima. Podigni ih naprijed do visine ramena i polako ih spusti bez zamaha.",
+        "steps": [
+          "Stani uspravno s bučicom u svakoj ruci ispred bedara.",
+          "Laktove drži blago savijenima i zategni trup.",
+          "Podigni bučice naprijed dok ruke ne dođu do visine ramena.",
+          "Kratko zastani na vrhu.",
+          "Polako spusti bučice natrag ispred bedara."
+        ],
+        "tips": [
+          "Ne zabacuj se unatrag da zamahneš bučicama.",
+          "Nema potrebe dizati iznad visine ramena."
+        ]
+      }
+    }
+  },
+  {
+    "slug": "hanging-leg-raise",
+    "primary_muscle": "abs",
+    "secondary_muscles": ["obliques", "forearms"],
+    "equipment": "bodyweight",
+    "difficulty": "advanced",
+    "mechanics": "isolation",
+    "tracking_type": "reps",
+    "translations": {
+      "en": {
+        "name": "Hanging Leg Raise",
+        "description": "A challenging hanging exercise that trains the abs, especially the lower part, along with grip strength.",
+        "instructions": "Hang from a bar with your body still and your core braced. Raise your legs by curling your pelvis upward, then lower them slowly without swinging.",
+        "steps": [
+          "Hang from a pull-up bar with an overhand grip and straight arms.",
+          "Brace your core and stop any swinging.",
+          "Raise your legs in front of you, tilting your pelvis up at the top.",
+          "Lift until your legs are at least parallel to the floor.",
+          "Lower your legs slowly back to the start."
+        ],
+        "tips": [
+          "Avoid using momentum to swing your legs up.",
+          "Bend your knees to make the exercise easier."
+        ]
+      },
+      "de": {
+        "name": "Beinheben im Hang",
+        "description": "Eine anspruchsvolle Übung im Hang, die die Bauchmuskeln, besonders den unteren Bereich, sowie deine Griffkraft trainiert.",
+        "instructions": "Häng dich mit ruhigem Körper und angespanntem Rumpf an eine Stange. Heb die Beine, indem du das Becken nach oben einrollst, und senk sie langsam ohne Schwung ab.",
+        "steps": [
+          "Häng dich im Obergriff mit gestreckten Armen an eine Klimmzugstange.",
+          "Spann den Rumpf an und stopp jedes Schwingen.",
+          "Heb die Beine nach vorne und kipp oben das Becken nach oben.",
+          "Heb sie, bis deine Beine mindestens parallel zum Boden sind.",
+          "Senk die Beine langsam zurück in die Ausgangsposition."
+        ],
+        "tips": [
+          "Vermeide es, die Beine mit Schwung hochzuholen.",
+          "Beug die Knie, um die Übung leichter zu machen."
+        ]
+      },
+      "hr": {
+        "name": "Podizanje nogu u visu",
+        "description": "Zahtjevna vježba u visu koja trenira trbušne mišiće, posebno donji dio, kao i snagu stiska.",
+        "instructions": "Objesi se na šipku s mirnim tijelom i zategnutim trupom. Podigni noge zaokretanjem zdjelice prema gore, a zatim ih polako spusti bez njihanja.",
+        "steps": [
+          "Objesi se na šipku za zgibove nathvatom s ispruženim rukama.",
+          "Zategni trup i zaustavi svako njihanje.",
+          "Podigni noge ispred sebe i na vrhu zaokreni zdjelicu prema gore.",
+          "Podiži dok noge nisu barem paralelne s podom.",
+          "Polako spusti noge natrag na početak."
+        ],
+        "tips": [
+          "Izbjegavaj zamah pri podizanju nogu.",
+          "Savij koljena ako želiš olakšati vježbu."
+        ]
+      }
+    }
+  },
+  {
+    "slug": "russian-twist",
+    "primary_muscle": "obliques",
+    "secondary_muscles": ["abs"],
+    "equipment": "bodyweight",
+    "difficulty": "beginner",
+    "mechanics": "isolation",
+    "tracking_type": "reps",
+    "translations": {
+      "en": {
+        "name": "Russian Twist",
+        "description": "A seated rotation exercise that trains the obliques and core control.",
+        "instructions": "Sit leaning back slightly with your chest up and your core braced. Rotate your torso from side to side in a controlled rhythm.",
+        "steps": [
+          "Sit on the floor with your knees bent and heels on the ground.",
+          "Lean back slightly while keeping your back straight.",
+          "Clasp your hands in front of your chest or hold a light weight.",
+          "Rotate your torso to one side, then to the other.",
+          "Count each side as one rep and keep the movement controlled."
+        ],
+        "tips": [
+          "Rotate through your torso, not just your arms.",
+          "Lift your feet off the floor only once the basic version feels easy."
+        ]
+      },
+      "de": {
+        "name": "Russian Twist",
+        "description": "Eine Rotationsübung im Sitzen, die die seitlichen Bauchmuskeln und die Kontrolle über deine Körpermitte trainiert.",
+        "instructions": "Setz dich hin und lehn dich mit aufrechter Brust und angespanntem Rumpf leicht zurück. Dreh den Oberkörper kontrolliert von Seite zu Seite.",
+        "steps": [
+          "Setz dich mit gebeugten Knien auf den Boden, die Fersen bleiben unten.",
+          "Lehn dich leicht zurück und halte den Rücken gerade.",
+          "Falte die Hände vor der Brust oder halte ein leichtes Gewicht.",
+          "Dreh den Oberkörper zu einer Seite und dann zur anderen.",
+          "Zähl jede Seite als eine Wiederholung und bleib kontrolliert."
+        ],
+        "tips": [
+          "Dreh dich aus dem Oberkörper, nicht nur mit den Armen.",
+          "Heb die Füße erst an, wenn dir die Grundversion leicht fällt."
+        ]
+      },
+      "hr": {
+        "name": "Ruski uvrtaj",
+        "description": "Sjedeća vježba rotacije koja trenira kose trbušne mišiće i kontrolu trupa.",
+        "instructions": "Sjedni i lagano se nagni unatrag s podignutim prsima i zategnutim trupom. Kontrolirano rotiraj trup s jedne strane na drugu.",
+        "steps": [
+          "Sjedni na pod sa savijenim koljenima i petama na podu.",
+          "Lagano se nagni unatrag, a leđa drži ravnima.",
+          "Spoji ruke ispred prsa ili drži lagani uteg.",
+          "Rotiraj trup na jednu stranu, a zatim na drugu.",
+          "Svaku stranu računaj kao jedno ponavljanje i radi kontrolirano."
+        ],
+        "tips": [
+          "Rotiraj trupom, ne samo rukama.",
+          "Stopala podigni s poda tek kad ti osnovna verzija postane lagana."
+        ]
+      }
+    }
+  },
+  {
+    "slug": "side-plank",
+    "primary_muscle": "obliques",
+    "secondary_muscles": ["abs", "glutes", "shoulders"],
+    "equipment": "bodyweight",
+    "difficulty": "beginner",
+    "mechanics": "isolation",
+    "tracking_type": "duration",
+    "translations": {
+      "en": {
+        "name": "Side Plank",
+        "description": "A timed side hold that builds endurance and stability in the obliques and the sides of your core.",
+        "instructions": "Support yourself on one forearm with your elbow under your shoulder and your body in a straight line. Keep your hips lifted and breathe steadily for the whole hold.",
+        "steps": [
+          "Lie on your side with your elbow directly under your shoulder.",
+          "Stack your feet or stagger them for more balance.",
+          "Lift your hips until your body forms a straight line from head to feet.",
+          "Hold the position while breathing calmly.",
+          "Lower your hips when the time is up and switch sides."
+        ],
+        "tips": [
+          "Don't let your hips sag toward the floor.",
+          "Bend your bottom knee to make it easier."
+        ]
+      },
+      "de": {
+        "name": "Seitstütz",
+        "description": "Eine seitliche Halteübung auf Zeit, die Ausdauer und Stabilität in den seitlichen Bauchmuskeln aufbaut.",
+        "instructions": "Stütz dich auf einen Unterarm, den Ellenbogen unter der Schulter und den Körper in einer geraden Linie. Halte die Hüfte oben und atme die ganze Zeit ruhig weiter.",
+        "steps": [
+          "Leg dich auf die Seite, der Ellenbogen direkt unter der Schulter.",
+          "Leg die Füße übereinander oder stell sie für mehr Gleichgewicht versetzt.",
+          "Heb die Hüfte, bis dein Körper vom Kopf bis zu den Füßen eine gerade Linie bildet.",
+          "Halte die Position und atme ruhig weiter.",
+          "Leg die Hüfte ab, wenn die Zeit um ist, und wechsle die Seite."
+        ],
+        "tips": [
+          "Lass die Hüfte nicht Richtung Boden sinken.",
+          "Beug das untere Knie, um es leichter zu machen."
+        ]
+      },
+      "hr": {
+        "name": "Bočni plank",
+        "description": "Bočna statička vježba na vrijeme koja razvija izdržljivost i stabilnost kosih trbušnih mišića i bočnog dijela trupa.",
+        "instructions": "Osloni se na jednu podlakticu s laktom ispod ramena i tijelom u ravnoj liniji. Kukove drži podignutima i mirno diši tijekom cijelog zadržavanja.",
+        "steps": [
+          "Lezi na bok s laktom točno ispod ramena.",
+          "Stavi stopala jedno na drugo ili jedno ispred drugoga za bolju ravnotežu.",
+          "Podigni kukove dok tijelo ne bude u ravnoj liniji od glave do stopala.",
+          "Zadrži položaj i mirno diši.",
+          "Spusti kukove kad istekne vrijeme i promijeni stranu."
+        ],
+        "tips": [
+          "Ne dopusti da kukovi propadnu prema podu.",
+          "Savij donje koljeno ako želiš olakšati vježbu."
+        ]
+      }
+    }
+  },
+  {
+    "slug": "ab-wheel-rollout",
+    "primary_muscle": "abs",
+    "secondary_muscles": ["obliques", "shoulders", "lower_back"],
+    "equipment": "bodyweight",
+    "difficulty": "advanced",
+    "mechanics": "isolation",
+    "tracking_type": "reps",
+    "translations": {
+      "en": {
+        "name": "Ab Wheel Rollout",
+        "description": "A demanding anti-extension exercise with an ab wheel that strongly challenges the abs and core stability.",
+        "instructions": "Kneel holding the ab wheel under your shoulders with your core braced. Roll forward as far as you can without your lower back sagging, then pull back to the start.",
+        "steps": [
+          "Kneel on a mat and hold the ab wheel on the floor under your shoulders.",
+          "Brace your abs and tuck your pelvis slightly.",
+          "Roll the wheel forward slowly, extending your body.",
+          "Stop before your lower back starts to arch.",
+          "Pull the wheel back toward your knees using your abs."
+        ],
+        "tips": [
+          "Start with a short range of motion and increase it gradually.",
+          "Never let your hips sag toward the floor."
+        ]
+      },
+      "de": {
+        "name": "Ab Wheel Rollout",
+        "description": "Eine anspruchsvolle Anti-Extensions-Übung mit dem Bauchroller, die Bauchmuskeln und Rumpfstabilität stark fordert.",
+        "instructions": "Knie dich hin und halte den Bauchroller unter den Schultern, der Rumpf ist angespannt. Roll so weit nach vorne, wie du kannst, ohne dass der untere Rücken durchhängt, und zieh dich zurück in die Ausgangsposition.",
+        "steps": [
+          "Knie dich auf eine Matte und halte den Bauchroller unter den Schultern am Boden.",
+          "Spann den Bauch an und kipp das Becken leicht ein.",
+          "Roll langsam nach vorne und streck dabei deinen Körper.",
+          "Stopp, bevor dein unterer Rücken ins Hohlkreuz geht.",
+          "Zieh den Roller mit der Bauchmuskulatur zurück Richtung Knie."
+        ],
+        "tips": [
+          "Fang mit einem kurzen Bewegungsweg an und steigere ihn langsam.",
+          "Lass die Hüfte nie Richtung Boden durchhängen."
+        ]
+      },
+      "hr": {
+        "name": "Ab wheel rollout",
+        "description": "Zahtjevna vježba protiv ekstenzije s trbušnim kotačem koja snažno izaziva trbušne mišiće i stabilnost trupa.",
+        "instructions": "Klekni i drži kotač ispod ramena sa zategnutim trupom. Otkotrljaj se naprijed koliko možeš bez propadanja donjeg dijela leđa, a zatim se vrati na početak.",
+        "steps": [
+          "Klekni na prostirku i drži kotač na podu ispod ramena.",
+          "Zategni trbuh i lagano podvuci zdjelicu.",
+          "Polako kotrljaj kotač naprijed i pritom ispruži tijelo.",
+          "Stani prije nego što ti se donji dio leđa počne izvijati.",
+          "Trbušnim mišićima povuci kotač natrag prema koljenima."
+        ],
+        "tips": [
+          "Počni s kratkim opsegom pokreta i postupno ga povećavaj.",
+          "Nikad ne dopusti da ti kukovi propadnu prema podu."
+        ]
+      }
+    }
+  },
+  {
+    "slug": "back-extension",
+    "primary_muscle": "lower_back",
+    "secondary_muscles": ["glutes", "hamstrings"],
+    "equipment": "machine",
+    "difficulty": "beginner",
+    "mechanics": "isolation",
+    "tracking_type": "reps",
+    "translations": {
+      "en": {
+        "name": "Back Extension",
+        "description": "A hyperextension bench exercise that strengthens the lower back, glutes and hamstrings.",
+        "instructions": "Set the pad just below your hips and keep your spine neutral. Lower your torso under control and raise it until your body is in a straight line.",
+        "steps": [
+          "Adjust the hip pad so it sits just below your hip bones.",
+          "Lock your ankles under the foot pads and cross your arms over your chest.",
+          "Lower your torso slowly by hinging at the hips.",
+          "Raise your torso until your body forms a straight line with your legs.",
+          "Pause briefly at the top before the next rep."
+        ],
+        "tips": [
+          "Don't hyperextend your back at the top.",
+          "Move slowly instead of swinging up and down."
+        ]
+      },
+      "de": {
+        "name": "Rückenstrecker",
+        "description": "Eine Übung an der Hyperextensionsbank, die unteren Rücken, Gesäß und hintere Oberschenkel kräftigt.",
+        "instructions": "Stell das Polster knapp unter der Hüfte ein und halte die Wirbelsäule neutral. Senk den Oberkörper kontrolliert ab und richte ihn auf, bis dein Körper eine gerade Linie bildet.",
+        "steps": [
+          "Stell das Hüftpolster so ein, dass es knapp unter deinen Hüftknochen liegt.",
+          "Klemm die Fußgelenke unter die Fußpolster und verschränk die Arme vor der Brust.",
+          "Senk den Oberkörper langsam ab, indem du dich in der Hüfte beugst.",
+          "Richte den Oberkörper auf, bis er mit den Beinen eine gerade Linie bildet.",
+          "Halte oben kurz inne, bevor du die nächste Wiederholung machst."
+        ],
+        "tips": [
+          "Überstreck den Rücken oben nicht.",
+          "Beweg dich langsam, statt auf und ab zu schwingen."
+        ]
+      },
+      "hr": {
+        "name": "Hiperekstenzija",
+        "description": "Vježba na klupi za hiperekstenziju koja jača donji dio leđa, gluteuse i stražnju ložu.",
+        "instructions": "Namjesti jastučić odmah ispod kukova i drži kralježnicu neutralnom. Kontrolirano spusti trup i podigni ga dok tijelo ne bude u ravnoj liniji.",
+        "steps": [
+          "Namjesti jastučić za kukove tako da bude odmah ispod kostiju kukova.",
+          "Zakači gležnjeve ispod jastučića za stopala i prekriži ruke na prsima.",
+          "Polako spusti trup pregibom u kukovima.",
+          "Podigni trup dok ne bude u ravnoj liniji s nogama.",
+          "Kratko zastani na vrhu prije sljedećeg ponavljanja."
+        ],
+        "tips": [
+          "Ne izvijaj leđa previše na vrhu.",
+          "Kreći se polako umjesto da se njišeš gore-dolje."
+        ]
+      }
+    }
+  },
+  {
+    "slug": "goblet-squat",
+    "primary_muscle": "quads",
+    "secondary_muscles": ["glutes", "abs"],
+    "equipment": "kettlebell",
+    "difficulty": "beginner",
+    "mechanics": "compound",
+    "tracking_type": "reps",
+    "translations": {
+      "en": {
+        "name": "Kettlebell Goblet Squat",
+        "description": "A beginner-friendly squat with the weight held at your chest that builds the quads and glutes and teaches good squat form.",
+        "instructions": "Hold the kettlebell close to your chest and keep your torso upright. Squat down between your knees to a comfortable depth and drive back up through your whole foot.",
+        "steps": [
+          "Hold a kettlebell by the horns close to your chest.",
+          "Stand with your feet slightly wider than shoulder width, toes turned out a little.",
+          "Brace your core and keep your chest up.",
+          "Squat down by bending your hips and knees, letting your elbows travel between your knees.",
+          "Drive through your whole foot to stand back up."
+        ],
+        "tips": [
+          "Keep your heels flat on the floor.",
+          "Don't let your knees cave inward."
+        ]
+      },
+      "de": {
+        "name": "Goblet Squat mit Kettlebell",
+        "description": "Eine einsteigerfreundliche Kniebeuge mit dem Gewicht vor der Brust, die Quadrizeps und Gesäß aufbaut und dir eine saubere Kniebeugetechnik beibringt.",
+        "instructions": "Halte die Kettlebell nah an der Brust und den Oberkörper aufrecht. Geh zwischen den Knien in eine angenehme Tiefe und drück dich über den ganzen Fuß wieder hoch.",
+        "steps": [
+          "Halte eine Kettlebell an den Griffseiten nah vor der Brust.",
+          "Stell die Füße etwas breiter als schulterbreit, die Zehen leicht nach außen.",
+          "Spann den Rumpf an und halte die Brust oben.",
+          "Geh in die Hocke, indem du Hüfte und Knie beugst, die Ellenbogen wandern zwischen die Knie.",
+          "Drück dich über den ganzen Fuß wieder nach oben."
+        ],
+        "tips": [
+          "Lass die Fersen flach am Boden.",
+          "Lass die Knie nicht nach innen fallen."
+        ]
+      },
+      "hr": {
+        "name": "Goblet čučanj s kettlebellom",
+        "description": "Čučanj prilagođen početnicima s utegom ispred prsa koji razvija kvadricepse i gluteuse te uči pravilnu tehniku čučnja.",
+        "instructions": "Drži kettlebell blizu prsa, a trup uspravno. Spusti se između koljena do ugodne dubine i odgurni se kroz cijelo stopalo.",
+        "steps": [
+          "Drži kettlebell za bočne dijelove ručke blizu prsa.",
+          "Stani sa stopalima malo šire od ramena, prsti lagano prema van.",
+          "Zategni trup i drži prsa podignuta.",
+          "Spusti se savijanjem kukova i koljena, a laktovi neka idu između koljena.",
+          "Odgurni se kroz cijelo stopalo i ustani."
+        ],
+        "tips": [
+          "Pete drži ravno na podu.",
+          "Ne dopusti da ti koljena padaju prema unutra."
+        ]
+      }
+    }
+  },
+  {
+    "slug": "kettlebell-swing",
+    "primary_muscle": "glutes",
+    "secondary_muscles": ["hamstrings", "lower_back", "abs"],
+    "equipment": "kettlebell",
+    "difficulty": "intermediate",
+    "mechanics": "compound",
+    "tracking_type": "reps",
+    "translations": {
+      "en": {
+        "name": "Kettlebell Swing",
+        "description": "An explosive hip-hinge movement that builds powerful glutes and hamstrings and boosts conditioning.",
+        "instructions": "Hike the kettlebell back between your legs with a flat back. Snap your hips forward to swing it to chest height, letting your arms stay relaxed.",
+        "steps": [
+          "Stand with your feet slightly wider than hip width and a kettlebell on the floor in front of you.",
+          "Hinge at the hips and grab the handle with both hands.",
+          "Hike the kettlebell back between your legs.",
+          "Drive your hips forward forcefully to swing the kettlebell up to about chest height.",
+          "Let it fall back between your legs and hinge to absorb it before the next rep."
+        ],
+        "tips": [
+          "This is a hip hinge, not a squat or a front raise.",
+          "Stand tall at the top with glutes squeezed; don't lean back."
+        ]
+      },
+      "de": {
+        "name": "Kettlebell Swing",
+        "description": "Eine explosive Hüftbeuge-Bewegung, die kraftvolles Gesäß und hintere Oberschenkel aufbaut und deine Kondition verbessert.",
+        "instructions": "Schwing die Kettlebell mit geradem Rücken zwischen den Beinen nach hinten. Schieb die Hüfte explosiv nach vorne, damit sie bis auf Brusthöhe schwingt, und lass die Arme dabei locker.",
+        "steps": [
+          "Stell dich etwas breiter als hüftbreit hin, die Kettlebell steht vor dir auf dem Boden.",
+          "Beug dich aus der Hüfte und greif den Griff mit beiden Händen.",
+          "Schwing die Kettlebell zwischen den Beinen nach hinten.",
+          "Schieb die Hüfte kraftvoll nach vorne, sodass die Kettlebell bis etwa auf Brusthöhe schwingt.",
+          "Lass sie zwischen die Beine zurückfallen und fang sie mit einer Hüftbeuge ab, bevor die nächste Wiederholung kommt."
+        ],
+        "tips": [
+          "Das ist eine Hüftbeuge, keine Kniebeuge und kein Frontheben.",
+          "Steh oben aufrecht mit angespanntem Gesäß und lehn dich nicht zurück."
+        ]
+      },
+      "hr": {
+        "name": "Zamah kettlebellom",
+        "description": "Eksplozivni pokret pregiba u kukovima koji razvija snažne gluteuse i stražnju ložu te poboljšava kondiciju.",
+        "instructions": "Zamahni kettlebell unatrag između nogu s ravnim leđima. Eksplozivno gurni kukove naprijed da kettlebell odleti do visine prsa, a ruke drži opuštenima.",
+        "steps": [
+          "Stani sa stopalima malo šire od kukova, s kettlebellom na podu ispred sebe.",
+          "Nagni se iz kukova i uhvati ručku objema rukama.",
+          "Zamahni kettlebell unatrag između nogu.",
+          "Snažno gurni kukove naprijed da kettlebell zamahne do otprilike visine prsa.",
+          "Pusti ga da se vrati između nogu i amortiziraj ga pregibom u kukovima prije sljedećeg ponavljanja."
+        ],
+        "tips": [
+          "Ovo je pregib u kukovima, a ne čučanj ili prednje podizanje.",
+          "Na vrhu stani uspravno sa stisnutim gluteusima i ne zabacuj se unatrag."
+        ]
+      }
+    }
+  },
+  {
+    "slug": "smith-machine-squat",
+    "primary_muscle": "quads",
+    "secondary_muscles": ["glutes", "hamstrings"],
+    "equipment": "smith_machine",
+    "difficulty": "beginner",
+    "mechanics": "compound",
+    "tracking_type": "reps",
+    "translations": {
+      "en": {
+        "name": "Smith Machine Squat",
+        "description": "A squat on a guided bar path that lets you focus on the quads and glutes with less balance demand.",
+        "instructions": "Set the bar on your upper back and place your feet slightly in front of your body. Squat down under control and press back up, using the safety stops for protection.",
+        "steps": [
+          "Set the safety stops just below your lowest squat depth.",
+          "Step under the bar and rest it across your upper back.",
+          "Place your feet shoulder-width apart, slightly in front of the bar.",
+          "Unlock the bar and squat down by bending your hips and knees.",
+          "Press through your whole foot to stand back up, then re-lock the bar after the set."
+        ],
+        "tips": [
+          "Experiment with foot position to find what feels best for your knees.",
+          "Keep your back against the bar path, not leaning forward."
+        ]
+      },
+      "de": {
+        "name": "Kniebeuge an der Multipresse",
+        "description": "Eine Kniebeuge mit geführter Stange, bei der du dich mit weniger Gleichgewichtsarbeit auf Quadrizeps und Gesäß konzentrieren kannst.",
+        "instructions": "Leg die Stange auf den oberen Rücken und stell die Füße etwas vor deinen Körper. Geh kontrolliert in die Hocke und drück dich wieder hoch, die Sicherheitsstopper schützen dich dabei.",
+        "steps": [
+          "Stell die Sicherheitsstopper knapp unter deiner tiefsten Position ein.",
+          "Stell dich unter die Stange und leg sie auf deinen oberen Rücken.",
+          "Stell die Füße schulterbreit und leicht vor die Stange.",
+          "Entriegel die Stange und geh in die Hocke, indem du Hüfte und Knie beugst.",
+          "Drück dich über den ganzen Fuß wieder hoch und häng die Stange nach dem Satz wieder ein."
+        ],
+        "tips": [
+          "Probier verschiedene Fußpositionen aus, bis es sich für deine Knie gut anfühlt.",
+          "Bleib mit dem Rücken in der Stangenbahn, statt dich nach vorne zu lehnen."
+        ]
+      },
+      "hr": {
+        "name": "Čučanj na Smith spravi",
+        "description": "Čučanj s vođenom šipkom koji ti omogućuje fokus na kvadricepse i gluteuse uz manje zahtjeva za ravnotežom.",
+        "instructions": "Postavi šipku na gornji dio leđa, a stopala malo ispred tijela. Kontrolirano se spusti i potisni natrag gore, a sigurnosni graničnici te štite.",
+        "steps": [
+          "Namjesti sigurnosne graničnike malo ispod tvoje najniže točke čučnja.",
+          "Stani ispod šipke i postavi je na gornji dio leđa.",
+          "Postavi stopala u širini ramena, malo ispred šipke.",
+          "Otključaj šipku i spusti se savijanjem kukova i koljena.",
+          "Odgurni se kroz cijelo stopalo i ustani, a nakon serije ponovno zaključaj šipku."
+        ],
+        "tips": [
+          "Isprobaj različite položaje stopala dok ne nađeš onaj koji odgovara tvojim koljenima.",
+          "Leđa drži u liniji putanje šipke, ne naginji se naprijed."
+        ]
+      }
+    }
+  },
+  {
+    "slug": "band-pull-apart",
+    "primary_muscle": "shoulders",
+    "secondary_muscles": ["traps", "back"],
+    "equipment": "band",
+    "difficulty": "beginner",
+    "mechanics": "isolation",
+    "tracking_type": "reps",
+    "translations": {
+      "en": {
+        "name": "Band Pull-Apart",
+        "description": "A light resistance band exercise that strengthens the rear delts and upper back and is great as a warm-up.",
+        "instructions": "Hold the band at shoulder height with straight arms. Pull it apart until it touches your chest, squeezing your shoulder blades, then return slowly.",
+        "steps": [
+          "Hold a resistance band with both hands about shoulder-width apart.",
+          "Raise your arms straight in front of you at shoulder height.",
+          "Pull the band apart by moving your hands out to the sides.",
+          "Stop when the band touches your chest and squeeze your shoulder blades together.",
+          "Return slowly to the start, keeping tension on the band."
+        ],
+        "tips": [
+          "Keep your ribs down and avoid arching your back.",
+          "Don't shrug your shoulders toward your ears."
+        ]
+      },
+      "de": {
+        "name": "Band Pull-Apart",
+        "description": "Eine leichte Übung mit dem Widerstandsband, die hintere Schultern und oberen Rücken stärkt und sich super zum Aufwärmen eignet.",
+        "instructions": "Halte das Band mit gestreckten Armen auf Schulterhöhe. Zieh es auseinander, bis es die Brust berührt, drück dabei die Schulterblätter zusammen und geh langsam zurück.",
+        "steps": [
+          "Halte ein Widerstandsband mit beiden Händen etwa schulterbreit.",
+          "Heb die Arme gestreckt vor dir auf Schulterhöhe.",
+          "Zieh das Band auseinander, indem du die Hände zur Seite führst.",
+          "Stopp, wenn das Band die Brust berührt, und drück die Schulterblätter zusammen.",
+          "Geh langsam zurück in die Ausgangsposition und halte das Band unter Spannung."
+        ],
+        "tips": [
+          "Halte die Rippen unten und mach kein Hohlkreuz.",
+          "Zieh die Schultern nicht Richtung Ohren."
+        ]
+      },
+      "hr": {
+        "name": "Razvlačenje elastične trake",
+        "description": "Lagana vježba s elastičnom trakom koja jača stražnja ramena i gornji dio leđa te je odlična za zagrijavanje.",
+        "instructions": "Drži traku ispruženim rukama u visini ramena. Razvuci je dok ne dotakne prsa, stisni lopatice i polako se vrati.",
+        "steps": [
+          "Drži elastičnu traku objema rukama otprilike u širini ramena.",
+          "Podigni ispružene ruke ispred sebe do visine ramena.",
+          "Razvuci traku pomicanjem ruku u stranu.",
+          "Stani kad traka dotakne prsa i stisni lopatice.",
+          "Polako se vrati na početak, a traku drži napetom."
+        ],
+        "tips": [
+          "Rebra drži spuštena i ne izvijaj leđa.",
+          "Ne podiži ramena prema ušima."
+        ]
+      }
+    }
+  },
+  {
+    "slug": "wrist-curl",
+    "primary_muscle": "forearms",
+    "secondary_muscles": [],
+    "equipment": "dumbbell",
+    "difficulty": "beginner",
+    "mechanics": "isolation",
+    "tracking_type": "reps",
+    "translations": {
+      "en": {
+        "name": "Seated Dumbbell Wrist Curl",
+        "description": "A small isolation exercise that builds the forearm flexors and grip strength.",
+        "instructions": "Rest your forearms on your thighs or a bench with your palms facing up. Curl the dumbbells up using only your wrists, then lower them slowly.",
+        "steps": [
+          "Sit on a bench holding a dumbbell in each hand with your palms facing up.",
+          "Rest your forearms on your thighs so your wrists hang just past your knees.",
+          "Lower the dumbbells slowly by bending your wrists downward.",
+          "Curl your wrists up as far as you can.",
+          "Squeeze briefly at the top and repeat."
+        ],
+        "tips": [
+          "Keep your forearms still on your thighs.",
+          "Use a light weight and a full range of motion."
+        ]
+      },
+      "de": {
+        "name": "Handgelenkcurls mit Kurzhanteln im Sitzen",
+        "description": "Eine kleine Isolationsübung, die die Unterarmbeuger und deine Griffkraft stärkt.",
+        "instructions": "Leg die Unterarme mit den Handflächen nach oben auf die Oberschenkel oder eine Bank. Curl die Hanteln nur aus den Handgelenken hoch und senk sie langsam ab.",
+        "steps": [
+          "Setz dich auf eine Bank und halte je eine Hantel, die Handflächen zeigen nach oben.",
+          "Leg die Unterarme so auf die Oberschenkel, dass die Handgelenke knapp über die Knie hinausragen.",
+          "Senk die Hanteln langsam, indem du die Handgelenke nach unten beugst.",
+          "Curl die Handgelenke so weit wie möglich nach oben.",
+          "Spann oben kurz an und wiederhole."
+        ],
+        "tips": [
+          "Lass die Unterarme ruhig auf den Oberschenkeln liegen.",
+          "Nimm ein leichtes Gewicht und nutz den vollen Bewegungsumfang."
+        ]
+      },
+      "hr": {
+        "name": "Pregib zapešća bučicama u sjedećem položaju",
+        "description": "Mala izolacijska vježba koja jača pregibače podlaktice i snagu stiska.",
+        "instructions": "Osloni podlaktice na bedra ili klupu s dlanovima prema gore. Podigni bučice samo pokretom zapešća, a zatim ih polako spusti.",
+        "steps": [
+          "Sjedni na klupu i drži bučicu u svakoj ruci s dlanovima prema gore.",
+          "Osloni podlaktice na bedra tako da zapešća budu malo iza koljena.",
+          "Polako spusti bučice savijanjem zapešća prema dolje.",
+          "Podigni zapešća što više možeš.",
+          "Kratko stisni na vrhu i ponovi."
+        ],
+        "tips": [
+          "Podlaktice drži mirno na bedrima.",
+          "Koristi lagani teret i puni opseg pokreta."
+        ]
+      }
+    }
+  },
+  {
+    "slug": "farmers-walk",
+    "primary_muscle": "forearms",
+    "secondary_muscles": ["traps", "abs"],
+    "equipment": "dumbbell",
+    "difficulty": "intermediate",
+    "mechanics": "compound",
+    "tracking_type": "duration",
+    "translations": {
+      "en": {
+        "name": "Farmer's Walk",
+        "description": "A timed loaded carry that builds grip strength, traps and full-body stability.",
+        "instructions": "Pick up heavy dumbbells with a flat back and stand tall. Walk with short, controlled steps while keeping your shoulders down and core braced.",
+        "steps": [
+          "Place a heavy dumbbell on each side of your feet.",
+          "Hinge down with a flat back, grip the dumbbells and stand up tall.",
+          "Brace your core and pull your shoulders back and down.",
+          "Walk forward with short, steady steps for the set time.",
+          "Stop and set the dumbbells down with a flat back."
+        ],
+        "tips": [
+          "Don't let the weights pull your shoulders forward or your torso sideways.",
+          "Look straight ahead and breathe steadily."
+        ]
+      },
+      "de": {
+        "name": "Farmer's Walk",
+        "description": "Ein Tragen von Gewichten auf Zeit, das Griffkraft, Trapezmuskel und Stabilität im ganzen Körper aufbaut.",
+        "instructions": "Heb schwere Kurzhanteln mit geradem Rücken auf und steh aufrecht. Geh mit kurzen, kontrollierten Schritten, die Schultern bleiben unten und der Rumpf angespannt.",
+        "steps": [
+          "Stell neben jeden Fuß eine schwere Kurzhantel.",
+          "Beug dich mit geradem Rücken runter, greif die Hanteln und richte dich auf.",
+          "Spann den Rumpf an und zieh die Schultern nach hinten unten.",
+          "Geh mit kurzen, gleichmäßigen Schritten für die vorgegebene Zeit nach vorne.",
+          "Bleib stehen und stell die Hanteln mit geradem Rücken ab."
+        ],
+        "tips": [
+          "Lass dich von den Gewichten nicht nach vorne oder zur Seite ziehen.",
+          "Schau geradeaus und atme gleichmäßig."
+        ]
+      },
+      "hr": {
+        "name": "Farmerov hod",
+        "description": "Nošenje tereta na vrijeme koje razvija snagu stiska, trapez i stabilnost cijelog tijela.",
+        "instructions": "Podigni teške bučice s ravnim leđima i uspravi se. Hodaj kratkim, kontroliranim koracima s ramenima dolje i zategnutim trupom.",
+        "steps": [
+          "Postavi tešku bučicu sa svake strane stopala.",
+          "Spusti se s ravnim leđima, uhvati bučice i uspravi se.",
+          "Zategni trup i povuci ramena unatrag i dolje.",
+          "Hodaj naprijed kratkim, ujednačenim koracima tijekom zadanog vremena.",
+          "Zaustavi se i spusti bučice s ravnim leđima."
+        ],
+        "tips": [
+          "Ne dopusti da te utezi povuku ramenima naprijed ili trupom u stranu.",
+          "Gledaj ravno naprijed i diši ravnomjerno."
+        ]
+      }
+    }
+  },
+  {
+    "slug": "good-morning",
+    "primary_muscle": "hamstrings",
+    "secondary_muscles": ["glutes", "lower_back"],
+    "equipment": "barbell",
+    "difficulty": "advanced",
+    "mechanics": "compound",
+    "tracking_type": "reps",
+    "translations": {
+      "en": {
+        "name": "Barbell Good Morning",
+        "description": "A hip hinge with the bar on your back that strengthens the hamstrings, glutes and lower back.",
+        "instructions": "Rest the bar on your upper back and keep your knees soft. Push your hips back and lower your torso with a flat back, then drive your hips forward to stand up.",
+        "steps": [
+          "Set the bar across your upper back as you would for a squat.",
+          "Stand with your feet hip-width apart and your knees slightly bent.",
+          "Brace your core and push your hips back, lowering your torso.",
+          "Stop when you feel a strong hamstring stretch or your torso nears parallel.",
+          "Drive your hips forward to return to standing."
+        ],
+        "tips": [
+          "Start light; this exercise loads the lower back strongly.",
+          "Stop the descent before your back begins to round."
+        ]
+      },
+      "de": {
+        "name": "Good Morning mit Langhantel",
+        "description": "Eine Hüftbeuge mit der Stange auf dem Rücken, die hintere Oberschenkel, Gesäß und unteren Rücken kräftigt.",
+        "instructions": "Leg die Stange auf den oberen Rücken und lass die Knie locker. Schieb die Hüfte nach hinten, senk den Oberkörper mit geradem Rücken und schieb die Hüfte wieder nach vorne, um dich aufzurichten.",
+        "steps": [
+          "Leg die Stange wie bei der Kniebeuge auf deinen oberen Rücken.",
+          "Stell dich hüftbreit hin, die Knie leicht gebeugt.",
+          "Spann den Rumpf an, schieb die Hüfte nach hinten und senk den Oberkörper.",
+          "Stopp, wenn du eine starke Dehnung hinten im Oberschenkel spürst oder dein Oberkörper fast waagerecht ist.",
+          "Schieb die Hüfte nach vorne und richte dich wieder auf."
+        ],
+        "tips": [
+          "Fang leicht an, denn die Übung belastet den unteren Rücken stark.",
+          "Stopp das Absenken, bevor dein Rücken rund wird."
+        ]
+      },
+      "hr": {
+        "name": "Good morning sa šipkom",
+        "description": "Pregib u kukovima sa šipkom na leđima koji jača stražnju ložu, gluteuse i donji dio leđa.",
+        "instructions": "Postavi šipku na gornji dio leđa i drži koljena opuštena. Gurni kukove unatrag i spusti trup s ravnim leđima, a zatim gurni kukove naprijed i uspravi se.",
+        "steps": [
+          "Postavi šipku na gornji dio leđa kao za čučanj.",
+          "Stani u širini kukova s blago savijenim koljenima.",
+          "Zategni trup, gurni kukove unatrag i spusti trup.",
+          "Stani kad osjetiš snažno istezanje stražnje lože ili kad je trup gotovo vodoravan.",
+          "Gurni kukove naprijed i vrati se u uspravan položaj."
+        ],
+        "tips": [
+          "Počni s lakšim teretom jer ova vježba jako opterećuje donji dio leđa.",
+          "Zaustavi spuštanje prije nego se leđa počnu zaobljavati."
+        ]
+      }
+    }
+  }
+]
