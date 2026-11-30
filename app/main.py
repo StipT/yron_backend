@@ -1,3 +1,5 @@
+import logging
+
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 
@@ -8,11 +10,16 @@ from app.core.errors import register_exception_handlers
 
 def create_app() -> FastAPI:
     settings = get_settings()
+    logging.basicConfig(level=settings.log_level)
+    docs = settings.show_docs
     app = FastAPI(
         title="Yron API",
-        version="1.0.0",
+        version="1.1.0",
         description="Backend for the Yron gym app: programs, workouts, stats, exercise library "
         "and offline-first sync.",
+        docs_url="/docs" if docs else None,
+        redoc_url="/redoc" if docs else None,
+        openapi_url="/openapi.json" if docs else None,
     )
     if settings.cors_origins:
         app.add_middleware(

@@ -41,7 +41,7 @@ services:
       db: { condition: service_healthy }
       minio-init: { condition: service_completed_successfully }
     environment:
-      ENVIRONMENT: local
+      ENVIRONMENT: dev
       DATABASE_URL: postgresql+asyncpg://yron:yron@db:5432/yron
       JWT_SECRET: local-dev-secret-change-me-0123456789abcdef
       CORS_ORIGINS: '["*"]'
