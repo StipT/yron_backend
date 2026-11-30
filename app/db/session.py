@@ -1,10 +1,9 @@
 from collections.abc import AsyncIterator
 
-from sqlalchemy import select
+from sqlalchemy import text
 from sqlalchemy.ext.asyncio import AsyncSession, async_sessionmaker, create_async_engine
 
 from app.core.config import get_settings
-from app.db.base import sync_version_seq
 
 settings = get_settings()
 
@@ -17,5 +16,11 @@ async def get_db() -> AsyncIterator[AsyncSession]:
         yield session
 
 
-async def next_version(session: AsyncSession) -> int:
-    return int((await session.execute(select(sync_version_seq.next_value()))).scalar_one())
+async def next_version(session: AsyncSession) -> tuple[int, int]:
+    """New server version plus the current top-level transaction id (assigned if needed)."""
+    row = (
+        await session.execute(
+            text("SELECT nextval('sync_version_seq'), pg_current_xact_id()::text::bigint")
+        )
+    ).one()
+    return int(row[0]), int(row[1])

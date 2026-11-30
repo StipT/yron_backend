@@ -1,10 +1,17 @@
 import uuid
 
+from sqlalchemy import select
+
+from app.db.session import SessionLocal
+from app.models import User
+from app.schemas.program import ProgramIn
+from app.services import programs as program_service
+from app.services.sync import decode_cursor
 from tests.conftest import bearer, exercise_id, register
 from tests.test_workouts import workout_payload
 
 
-async def pull_all(client, headers, cursor=0, limit=200) -> tuple[dict, int]:
+async def pull_all(client, headers, cursor="0", limit=200) -> tuple[dict, str]:
     merged = {"programs": [], "workouts": [], "exercises": [], "profile": None}
     while True:
         resp = await client.get(f"/api/v1/sync/pull?cursor={cursor}&limit={limit}", headers=headers)
@@ -13,7 +20,7 @@ async def pull_all(client, headers, cursor=0, limit=200) -> tuple[dict, int]:
         for key in ("programs", "workouts", "exercises"):
             merged[key] += body["changes"][key]
         merged["profile"] = body["changes"]["profile"] or merged["profile"]
-        assert body["cursor"] >= cursor
+        assert decode_cursor(body["cursor"]) >= decode_cursor(cursor)
         cursor = body["cursor"]
         if not body["has_more"]:
             return merged, cursor
@@ -72,7 +79,7 @@ async def test_push_then_pull_roundtrip(client, auth):
     assert [r["entity"] for r in results] == ["workout", "program", "exercise", "profile"]
 
     pulled, new_cursor = await pull_all(client, auth, cursor)
-    assert new_cursor > cursor
+    assert decode_cursor(new_cursor) > decode_cursor(cursor)
     assert [p["id"] for p in pulled["programs"]] == [program_id]
     assert [w["id"] for w in pulled["workouts"]] == [workout["id"]]
     assert pulled["workouts"][0]["program_id"] == program_id
@@ -177,3 +184,38 @@ async def test_unpublished_global_exercise_is_tombstoned(client, auth, admin_aut
     pulled, _ = await pull_all(client, auth, cursor)
     assert pulled["exercises"][0]["id"] == full["id"]
     assert pulled["exercises"][0]["deleted_at"] is not None
+
+
+async def test_out_of_order_commits_are_not_skipped(client, auth):
+    """A transaction that took a lower version but commits later must still be pulled."""
+    _, cursor = await pull_all(client, auth)
+    slow_id = uuid.uuid4()
+    async with SessionLocal() as slow:
+        user = await slow.scalar(select(User).where(User.email == "lifter@example.com"))
+        # Allocates a version and a transaction id, but does not commit yet.
+        await program_service.upsert(slow, user, slow_id, ProgramIn(name="Slow"))
+        await slow.flush()
+
+        fast = {"id": str(uuid.uuid4()), "name": "Fast"}
+        resp = await client.put(f"/api/v1/programs/{fast['id']}", headers=auth, json=fast)
+        assert resp.status_code in (200, 201), resp.text
+
+        # The fast write is held back while an older transaction is still running...
+        pulled, held_cursor = await pull_all(client, auth, cursor)
+        assert pulled["programs"] == []
+        assert held_cursor == cursor
+        await slow.commit()
+
+    # ...and both arrive once it commits, in commit-safe order.
+    pulled, _ = await pull_all(client, auth, held_cursor)
+    assert {p["name"] for p in pulled["programs"]} == {"Slow", "Fast"}
+    assert [p["name"] for p in pulled["programs"]][0] == "Slow"
+
+
+async def test_cursor_validation(client, auth):
+    resp = await client.get("/api/v1/sync/pull?cursor=garbage", headers=auth)
+    assert resp.status_code == 400
+    assert resp.json()["error"]["code"] == "invalid_cursor"
+    # Legacy numeric cursors restart a full sync.
+    legacy = (await client.get("/api/v1/sync/pull?cursor=42", headers=auth)).json()
+    assert len(legacy["changes"]["exercises"]) == 8

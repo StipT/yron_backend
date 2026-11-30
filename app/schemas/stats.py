@@ -97,6 +97,9 @@ class ContributionsOut(Schema):
 
 class DashboardOut(Schema):
     summary: SummaryOut
+    volume: VolumeSeriesOut = Field(
+        description="Zero-filled training volume series over the dashboard window"
+    )
     trends: list[StrengthTrendOut]
     personal_bests: list[PersonalBestOut]
 
@@ -138,7 +141,7 @@ class SyncChanges(Schema):
 
 
 class SyncPullResponse(Schema):
-    cursor: int
+    cursor: str = Field(description="Opaque; send back as `cursor` on the next pull")
     has_more: bool
     server_time: datetime
     changes: SyncChanges

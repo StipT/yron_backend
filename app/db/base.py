@@ -39,6 +39,9 @@ class SyncMixin(TimestampMixin):
     """Offline-first bookkeeping: server version, tombstone and client clock."""
 
     version: Mapped[int] = mapped_column(BigInteger, default=0, index=True)
+    # Top-level transaction id (xid8) of the last write; drives the sync pull cursor so
+    # that rows from transactions that commit out of order are never skipped.
+    txid: Mapped[int] = mapped_column(BigInteger, default=0, server_default="0", index=True)
     deleted_at: Mapped[datetime | None] = mapped_column(default=None)
     client_updated_at: Mapped[datetime | None] = mapped_column(default=None)
 

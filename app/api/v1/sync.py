@@ -14,10 +14,18 @@ async def pull(
     user: CurrentUser,
     db: DB,
     storage: StorageDep,
-    cursor: Annotated[int, Query(ge=0, description="`cursor` from the previous pull")] = 0,
+    cursor: Annotated[
+        str | None,
+        Query(
+            max_length=128,
+            description="Opaque `cursor` from the previous pull; omit or '0' for a full sync",
+        ),
+    ] = None,
     limit: Annotated[int, Query(ge=1, le=500)] = 200,
 ):
-    """Changes (incl. tombstones) since `cursor`. Repeat while `has_more` is true."""
+    """Changes (incl. tombstones) since `cursor`. Repeat while `has_more` is true, then store
+    the returned cursor. Changes from transactions still in flight are delivered on a later
+    pull, never skipped."""
     return await sync_service.pull(db, user, storage, cursor, limit)
 
 

@@ -9,7 +9,7 @@ from app.db.session import next_version
 
 async def touch(session: AsyncSession, obj: Any) -> int:
     """Stamp a syncable record with a fresh server version and updated_at."""
-    obj.version = await next_version(session)
+    obj.version, obj.txid = await next_version(session)
     obj.updated_at = utcnow()
     return obj.version
 
