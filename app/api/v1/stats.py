@@ -108,9 +108,12 @@ async def dashboard(
     trend_exercise_id: Annotated[list[uuid.UUID] | None, Query()] = None,
     pb_exercise_id: Annotated[list[uuid.UUID] | None, Query()] = None,
     weeks: Annotated[int, Query(ge=1, le=52)] = 5,
+    volume_bucket: Bucket = "week",
 ):
-    """Everything the progress dashboard shows in one call. Without explicit exercise ids,
-    the most-trained exercises are used (2 trend charts, 4 personal bests)."""
+    """Everything the progress dashboard shows in one call: monthly summary, a volume series
+    and strength trends over the last `weeks` weeks (current week included), and personal
+    bests. Without explicit exercise ids, the most-trained exercises are used (2 trend charts,
+    4 personal bests)."""
     unit = unit or user.weight_unit
     today = stats_service.local_today(user)
     summary_out = await stats_service.summary(db, user, today.replace(day=1), today, unit)
@@ -124,6 +127,7 @@ async def dashboard(
         )
         for ex_id in trend_ids
     ]
+    volume_out = await stats_service.volume_series(db, user, trend_from, today, unit, volume_bucket)
     pb_ids = pb_exercise_id or await stats_service.top_exercises(db, user, 4)
     pbs = await stats_service.personal_bests(db, user, unit, locale, pb_ids) if pb_ids else []
-    return DashboardOut(summary=summary_out, trends=trends, personal_bests=pbs)
+    return DashboardOut(summary=summary_out, volume=volume_out, trends=trends, personal_bests=pbs)

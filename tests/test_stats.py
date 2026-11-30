@@ -142,6 +142,15 @@ async def test_dashboard(client, auth):
     assert dash["summary"]["workouts_completed"] >= 0
     assert [t["exercise_id"] for t in dash["trends"]] == [squat]
     assert dash["personal_bests"][0]["max_weight"]["value"] == 100.0
+    volume = dash["volume"]
+    assert volume["bucket"] == "week" and len(volume["points"]) == 5
+    assert volume["points"][-1]["volume"] == 1000.0 and volume["points"][0]["volume"] == 0
+
+    daily = (
+        await client.get("/api/v1/stats/dashboard?weeks=1&volume_bucket=day", headers=auth)
+    ).json()["volume"]
+    assert daily["bucket"] == "day" and 1 <= len(daily["points"]) <= 7
+    assert daily["points"][-1]["volume"] == 1000.0
 
 
 async def test_range_validation(client, auth):
